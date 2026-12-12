@@ -1,13 +1,14 @@
-# MysteryStay — Intelligent Mystery Hotel Booking Platform
+<div align="center">
 
-[![Java 21](https://img.shields.io/badge/Java-21%20LTS-orange.svg)](https://www.oracle.com/java/)
-[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.3.5-brightgreen.svg)](https://spring.io/projects/spring-boot)
-[![MySQL](https://img.shields.io/badge/MySQL-8.4%20%2F%209.x-blue.svg)](https://www.mysql.com/)
-[![React](https://img.shields.io/badge/React-18.3-61dafb.svg)](https://reactjs.org/)
-[![Vite](https://img.shields.io/badge/Vite-5.4-purple.svg)](https://vitejs.dev/)
-[![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-3.4-38bdf8.svg)](https://tailwindcss.com/)
+# MysteryStay
 
-> An intelligent, high-performance mystery hotel booking platform that enables hotels to monetize unsold room inventory through discounted, identity-masked deals. Hotel names remain confidential until booking confirmation.
+<p><em>An intelligent masked hotel inventory platform built as a modular monolith with transactional booking and DSA-powered search.</em></p>
+
+[Repository](https://github.com/Chakaliprakash/MysteryStay) · [Issues](https://github.com/Chakaliprakash/MysteryStay/issues) · [Developer portfolio](https://prakash-chakali-portfolio.vercel.app/)
+
+<sub>Prakash Chakali · Project documentation</sub>
+
+</div>
 
 ---
 
@@ -77,4 +78,5 @@ docker compose up -d
 I am a passionate Java developer focused on building scalable, user-friendly applications using Java, Spring Boot, React, and MySQL. I enjoy solving real-world problems through technology, exploring data structures and algorithms, and designing modern software experiences.
 
 MysteryStay reflects my interest in combining innovative ideas with practical technology to make travel more affordable and accessible.
+
 
