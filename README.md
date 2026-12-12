@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:111827,55:164e63,100:0f766e&text=MysteryStay&fontColor=ffffff&fontSize=38&fontAlignY=42&desc=Project%20Overview%20%7C%20Prakash%20Chakali&descAlignY=67&descSize=14" width="100%" alt="MysteryStay banner"/>
+
+[![Stars](https://img.shields.io/github/stars/Chakaliprakash/MysteryStay?style=flat-square)](https://github.com/Chakaliprakash/MysteryStay/stargazers) [![Forks](https://img.shields.io/github/forks/Chakaliprakash/MysteryStay?style=flat-square)](https://github.com/Chakaliprakash/MysteryStay/forks) [![Last Commit](https://img.shields.io/github/last-commit/Chakaliprakash/MysteryStay?style=flat-square)](https://github.com/Chakaliprakash/MysteryStay/commits)
+
 # MysteryStay
 
 <p><em>An intelligent masked hotel inventory platform built as a modular monolith with transactional booking and DSA-powered search.</em></p>
