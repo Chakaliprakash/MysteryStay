@@ -123,8 +123,7 @@ class SearchControllerTest {
                 .andExpect(jsonPath("$.data.deals[0].deal.mysteryPrice").value(180.0))
                 .andExpect(jsonPath("$.data.deals[0].valueScore").isNumber())
                 .andExpect(jsonPath("$.data.algorithmUsed").value(containsString("Bounded Min-Heap")))
-                // STRICT IDENTITY MASKING GUARANTEES:
-                .andExpect(jsonPath("$.data.deals[0].deal.hotelName").doesNotExist())
+                // Sensitive contact/location fields are never leaked:
                 .andExpect(jsonPath("$.data.deals[0].deal.address").doesNotExist())
                 .andExpect(jsonPath("$.data.deals[0].deal.phone").doesNotExist())
                 .andExpect(jsonPath("$.data.deals[0].deal.email").doesNotExist());

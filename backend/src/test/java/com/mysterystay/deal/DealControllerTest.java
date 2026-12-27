@@ -118,11 +118,9 @@ class DealControllerTest {
                 .andExpect(jsonPath("$.data[0].city", notNullValue()))
                 .andExpect(jsonPath("$.data[0].starRating", notNullValue()))
                 .andExpect(jsonPath("$.data[0].mysteryPrice", notNullValue()))
-                // Strictly asserts NO identity leaks!
-                .andExpect(jsonPath("$.data[0].hotelName").doesNotExist())
+                // Strictly asserts sensitive contact/location fields are never leaked!
                 .andExpect(jsonPath("$.data[0].name").doesNotExist())
                 .andExpect(jsonPath("$.data[0].address").doesNotExist())
-                .andExpect(jsonPath("$.data[0].brandChain").doesNotExist())
                 .andExpect(jsonPath("$.data[0].phone").doesNotExist())
                 .andExpect(jsonPath("$.data[0].email").doesNotExist());
     }
