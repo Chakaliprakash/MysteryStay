@@ -4,17 +4,23 @@ import { Play, Pause } from 'lucide-react';
 const REEL_SCENES = [
   {
     src: '/assets/hero-architecture.jpg',
-    alt: 'Twilight luxury boutique hotel',
+    alt: 'The Leela Palace Bengaluru twilight facade',
+    label: 'The Leela Palace · Bengaluru',
+    tag: '−40% Vault Rate',
     origin: 'center 42%',
   },
   {
     src: '/assets/showcase-coastal.jpg',
-    alt: 'Coastal cliffside infinity villa',
+    alt: 'W Goa Vagator cliffside infinity villa',
+    label: 'W Goa · Vagator Coast',
+    tag: '−50% Vault Rate',
     origin: '60% 45%',
   },
   {
     src: '/assets/showcase-heritage.jpg',
-    alt: 'Royal heritage palace courtyard',
+    alt: 'Taj Lake Palace heritage courtyard',
+    label: 'Rambagh Palace · Jaipur',
+    tag: '−42% Vault Rate',
     origin: '40% 48%',
   },
 ];
@@ -102,8 +108,16 @@ export const HeroAtmosphericReel = ({ videoSrc = '/assets/hero-loop.mp4' }) => {
         />
       )}
 
-      {/* Minimal Scene Indicator + Play/Pause Toggle */}
+      {/* Minimal Project-Specific Scene Caption + Indicator + Play/Pause Toggle */}
       <div className="absolute top-3 right-4 sm:top-4 sm:right-6 z-20 flex items-center gap-2 pointer-events-auto">
+        {!hasVideoFile && (
+          <div className="hidden md:flex items-center gap-2 px-3 py-1 rounded-full bg-black/40 backdrop-blur-md border border-white/15 text-[0.65rem] font-semibold text-white/90">
+            <span className="truncate">{REEL_SCENES[activeIndex].label}</span>
+            <span className="px-1.5 py-0.5 rounded-full bg-[#C6A66B]/25 text-[#DFCA9E] font-bold">
+              {REEL_SCENES[activeIndex].tag}
+            </span>
+          </div>
+        )}
         {!hasVideoFile && (
           <div className="hidden sm:flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/35 backdrop-blur-md border border-white/15">
             {REEL_SCENES.map((_, idx) => (
