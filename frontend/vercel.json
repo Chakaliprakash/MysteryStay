@@ -3,7 +3,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://mysterystay-backend.onrender.com/api/:path*"
+      "destination": "https://backend-production-90448b37.up.railway.app/api/:path*"
     },
     {
       "source": "/(.*)",
