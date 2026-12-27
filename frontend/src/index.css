@@ -104,6 +104,21 @@
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }
 }
+@keyframes heroKenBurns {
+  0%   { transform: scale(1.0) translate3d(0%, 0%, 0); }
+  50%  { transform: scale(1.1) translate3d(-1.5%, -1%, 0); }
+  100% { transform: scale(1.03) translate3d(1%, 0.5%, 0); }
+}
+@keyframes heroLightSweep {
+  0%   { transform: translateX(-65%); }
+  100% { transform: translateX(65%); }
+}
+.hero-ken-burns {
+  animation: heroKenBurns 7.5s ease-in-out infinite alternate;
+}
+.hero-light-sweep {
+  animation: heroLightSweep 9s ease-in-out infinite alternate;
+}
 
 /* Harmonize subpages with dark mode */
 :root[data-theme="dark"] .bg-white { background-color: #18181D !important; }

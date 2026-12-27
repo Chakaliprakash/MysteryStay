@@ -17,6 +17,7 @@ import {
 import SearchPanel from '../../components/forms/SearchPanel';
 import MysteryDealCard from '../../components/cards/MysteryDealCard';
 import Modal from '../../components/common/Modal';
+import HeroAtmosphericReel from '../../components/common/HeroAtmosphericReel';
 import { dealService } from '../../services/dealService';
 import { dsaService } from '../../services/dsaService';
 
@@ -74,6 +75,9 @@ export const LandingPage = () => {
     <div className="bg-[var(--bg-primary)] text-[var(--text-primary)] overflow-hidden">
       {/* 1. BOLD MODERN POSTER HERO (Sanzo Wada: Deep Pine Emerald × Chrysanthemum Gold × Persimmon) */}
       <section className="relative hero-mix text-[#FAF6EE] overflow-hidden pt-8 pb-10 sm:pt-12 sm:pb-14">
+        {/* Atmospheric Looping Hero Background Reel (plug-and-play Google Flow MP4 + Ken Burns fallback) */}
+        <HeroAtmosphericReel />
+
         {/* Bold Sweeping Forest Obsidian Wave Ribbons */}
         <svg
           aria-hidden="true"
