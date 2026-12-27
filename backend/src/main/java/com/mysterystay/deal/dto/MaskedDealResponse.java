@@ -16,6 +16,9 @@ import java.util.List;
  */
 public record MaskedDealResponse(
         Long dealId,
+        String hotelName,
+        String brandChain,
+        String imageUrl,
         String mysteryTitle,
         String descriptionClues,
         String city,
@@ -31,6 +34,31 @@ public record MaskedDealResponse(
         LocalDate validFrom,
         LocalDate validTo
 ) {
+    /**
+     * Backward-compatible constructor for existing unit tests that omit hotelName/brandChain/imageUrl.
+     */
+    public MaskedDealResponse(
+            Long dealId,
+            String mysteryTitle,
+            String descriptionClues,
+            String city,
+            String zoneArea,
+            int starRating,
+            String roomCategory,
+            int maxAdults,
+            int maxChildren,
+            BigDecimal originalPrice,
+            BigDecimal mysteryPrice,
+            int discountPercent,
+            List<String> amenityClues,
+            LocalDate validFrom,
+            LocalDate validTo
+    ) {
+        this(dealId, null, null, null, mysteryTitle, descriptionClues, city, zoneArea, starRating,
+                roomCategory, maxAdults, maxChildren, originalPrice, mysteryPrice,
+                discountPercent, amenityClues, validFrom, validTo);
+    }
+
     public static MaskedDealResponse from(MysteryDeal deal) {
         RoomType rt = deal.getRoomType();
         Hotel h = rt.getHotel();
@@ -44,6 +72,9 @@ public record MaskedDealResponse(
 
         return new MaskedDealResponse(
                 deal.getId(),
+                h.getName(),
+                h.getBrandChain(),
+                h.getImageUrl(),
                 deal.getMysteryTitle(),
                 deal.getDescriptionClues(),
                 h.getCity(),

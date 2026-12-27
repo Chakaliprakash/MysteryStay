@@ -7,7 +7,7 @@ const api = axios.create({
   headers: {
     'Content-Type': 'application/json',
   },
-  timeout: 10000,
+  timeout: 20000,
 });
 
 // Request interceptor: attach JWT Bearer token
@@ -22,12 +22,22 @@ api.interceptors.request.use(
   (error) => Promise.reject(error)
 );
 
-// Response interceptor: graceful 401 handling
+// Response interceptor: single retry for transient cold-start/5xx errors on idempotent GETs
 api.interceptors.response.use(
   (response) => response,
-  (error) => {
-    if (error.response?.status === 401) {
-      // Optional: Handle token refresh or session expiration
+  async (error) => {
+    const config = error.config;
+    const status = error.response?.status;
+    const isIdempotentGet = config?.method?.toLowerCase() === 'get';
+    const isTransient = !status || status === 502 || status === 503 || status === 504 || error.code === 'ECONNABORTED';
+
+    if (isIdempotentGet && isTransient && config && !config._retried) {
+      config._retried = true;
+      await new Promise((resolve) => setTimeout(resolve, 600));
+      return api(config);
+    }
+
+    if (status === 401) {
       console.warn('Session expired or unauthorized request.');
     }
     return Promise.reject(error);

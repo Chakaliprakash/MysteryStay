@@ -9,7 +9,7 @@ services:
     dockerfilePath: backend/Dockerfile
     dockerContext: backend
     plan: free
-    region: oregon
+    region: singapore
     healthCheckPath: /api/v1/health
     autoDeploy: true
     envVars:
@@ -49,3 +49,7 @@ services:
         value: MysteryStayWebhookSecret2026
       - key: RAZORPAY_CURRENCY
         value: USD
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash

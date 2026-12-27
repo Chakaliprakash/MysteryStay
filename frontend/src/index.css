@@ -3,82 +3,116 @@
 @tailwind utilities;
 
 @layer base {
+  /* Exact Classic MysteryStay Identity: Deep Forest Green × Champagne Gold × Warm Ivory */
   :root {
     color-scheme: light;
+    --poster-red: #14251F;
+    --poster-red-dark: #0C1814;
+    --bg-primary: #F8F6F0;
+    --bg-secondary: #EFECE4;
+    --surface-card: #FFFFFF;
+    --text-primary: #14251F;
+    --text-muted: #52605A;
+    --border-hair: rgba(20, 37, 31, 0.1);
+    --accent-primary: #14251F;
+    --accent-bright: #C6A66B;
+    --accent-coral: #C6A66B;
+    --accent-verify: #0D8A5E;
+    --glass-bg: rgba(20, 37, 31, 0.96);
     --navy-primary: #14251F;
     --ivory-base: #F8F6F0;
     --gold-champagne: #C6A66B;
   }
 
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --poster-red: #0E1C17;
+    --poster-red-dark: #08120E;
+    --bg-primary: #09130F;
+    --bg-secondary: #10201A;
+    --surface-card: #12241D;
+    --text-primary: #F8F6F0;
+    --text-muted: #A3B3AA;
+    --border-hair: rgba(198, 166, 107, 0.18);
+    --accent-primary: #C6A66B;
+    --accent-bright: #DFCA9E;
+    --accent-coral: #DFCA9E;
+    --accent-verify: #34D399;
+    --glass-bg: rgba(14, 28, 23, 0.95);
+  }
+
+  html { scroll-behavior: smooth; font-size: 84%; }
   body {
     margin: 0;
     font-family: "Plus Jakarta Sans", Inter, -apple-system, BlinkMacSystemFont, sans-serif;
-    background-color: #F8F6F0;
-    color: #1C1F24;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
     -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-    text-rendering: optimizeLegibility;
+    transition: background-color 0.25s ease, color 0.25s ease;
   }
 
-  /* GPU-Accelerated Fluid Layout */
-  * {
-    -webkit-tap-highlight-color: transparent;
+  .font-poster {
+    font-family: "Plus Jakarta Sans", Inter, sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 0.94;
   }
-
-  /* Editorial Serif Headings */
-  h1, h2, h3, .font-editorial {
-    font-family: "DM Serif Display", "Playfair Display", Georgia, serif;
-    letter-spacing: -0.015em;
+  .font-editorial {
+    font-family: "Plus Jakarta Sans", Inter, sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.03em;
   }
-
-  /* Tabular Numerals for Prices & Countdown Timers */
-  .tabular-nums {
-    font-variant-numeric: tabular-nums;
-  }
-
-  /* Custom Warm Scrollbar */
-  ::-webkit-scrollbar {
-    width: 6px;
-    height: 6px;
-  }
-  ::-webkit-scrollbar-track {
-    background: transparent;
-  }
-  ::-webkit-scrollbar-thumb {
-    background: #D8D4CA;
-    border-radius: 9999px;
-  }
-  ::-webkit-scrollbar-thumb:hover {
-    background: #C6A66B;
-  }
+  .tabular-nums { font-variant-numeric: tabular-nums; }
+  :focus-visible { outline: 2px solid var(--accent-primary); outline-offset: 2px; }
 }
 
 @layer utilities {
-  /* Subtle Luxury Hover Lift */
   .luxury-card-hover {
-    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1);
   }
   .luxury-card-hover:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 16px 36px -6px rgba(20, 37, 31, 0.08), 0 6px 14px -2px rgba(20, 37, 31, 0.04);
+    transform: translateY(-6px);
+    box-shadow: 0 24px 48px -12px rgba(13, 13, 15, 0.22);
   }
 
-  /* Champagne Shimmer Effect */
-  .shimmer-gold {
-    background: linear-gradient(90deg, #F8F6F0 0%, #F4EEDA 50%, #F8F6F0 100%);
-    background-size: 200% 100%;
-    animation: shimmer 2s infinite linear;
+  .glass-nav {
+    background: var(--glass-bg);
+    backdrop-filter: saturate(180%) blur(18px);
+    -webkit-backdrop-filter: saturate(180%) blur(18px);
+    border-bottom: 1px solid var(--border-hair);
   }
 
-  /* Discrete Mystery Blur for Hotel Identifiers */
-  .mystery-blur {
-    filter: blur(4px);
-    user-select: none;
-    pointer-events: none;
+  .hero-mix {
+    background: linear-gradient(125deg, #14251F 0%, #1F3A30 58%, #0C1814 100%);
   }
+  .marquee-track { display: flex; width: max-content; animation: marqueeScroll 26s linear infinite; }
+  .marquee-wrap:hover .marquee-track { animation-play-state: paused; }
+  .float-slow { animation: floatBadge 5.5s ease-in-out infinite alternate; }
+  .float-delay { animation: floatBadge 6.2s ease-in-out 1s infinite alternate; }
+  .spin-slow { animation: spinSlow 24s linear infinite; }
 }
 
-@keyframes shimmer {
-  0% { background-position: -200% 0; }
-  100% { background-position: 200% 0; }
+@keyframes marqueeScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+@keyframes floatBadge {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-10px); }
+}
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Harmonize subpages with dark mode */
+:root[data-theme="dark"] .bg-white { background-color: #18181D !important; }
+:root[data-theme="dark"] .bg-\[\#F6F4EF\], :root[data-theme="dark"] .bg-\[\#F8F6F0\] { background-color: #0D0D0F !important; }
+:root[data-theme="dark"] .bg-\[\#ECE8DF\], :root[data-theme="dark"] .bg-\[\#EFECE4\] { background-color: #16161A !important; }
+:root[data-theme="dark"] .text-\[\#101418\], :root[data-theme="dark"] .text-\[\#14251F\], :root[data-theme="dark"] .text-\[\#1C1F24\] { color: #FAF8F5 !important; }
+:root[data-theme="dark"] .text-\[\#5A626A\] { color: #A1A1AA !important; }
+:root[data-theme="dark"] .border-\[\#DDD7CB\], :root[data-theme="dark"] .border-\[\#E4DFD5\] { border-color: rgba(255,255,255,0.12) !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
 }

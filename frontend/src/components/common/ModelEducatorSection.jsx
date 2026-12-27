@@ -72,15 +72,15 @@ export const ModelEducatorSection = () => {
   ];
 
   return (
-    <section className="relative max-w-7xl mx-auto px-4 sm:px-8 py-16 space-y-16">
+    <section className="relative w-full px-4 sm:px-6 lg:px-10 xl:px-14 py-16 space-y-16">
       {/* 1. Header & Compelling Headline */}
       <div className="text-center max-w-3xl mx-auto space-y-4">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#14251F] text-[#C6A66B] text-xs font-semibold border border-[#C6A66B]/30 shadow-sm">
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#101418] text-[#B8864B] text-xs font-semibold border border-[#B8864B]/30 shadow-sm">
           <Sparkles className="w-3.5 h-3.5" />
           <span>Not Just Another Hotel Booking Platform</span>
         </div>
 
-        <h2 className="font-editorial text-4xl sm:text-6xl text-[#14251F] leading-tight">
+        <h2 className="font-editorial text-4xl sm:text-6xl text-[#101418] leading-tight">
           "The Hotel Is a Mystery.<br />
           <span className="italic font-light text-[#8C6D32]">The Deal Is Real."</span>
         </h2>
@@ -92,7 +92,7 @@ export const ModelEducatorSection = () => {
         <div className="pt-2">
           <button
             onClick={() => setShowWalkthroughModal(true)}
-            className="px-6 py-3 rounded-xl bg-[#C6A66B] hover:bg-[#B5955A] text-[#14251F] font-bold text-xs uppercase tracking-wider transition-all shadow-luxury-gold inline-flex items-center gap-2"
+            className="px-6 py-3 rounded-xl bg-[#B8864B] hover:bg-[#9E703B] text-[#101418] font-bold text-xs uppercase tracking-wider transition-all shadow-luxury-gold inline-flex items-center gap-2"
           >
             <HelpCircle className="w-4 h-4" /> Discover How It Works <ArrowRight className="w-4 h-4" />
           </button>
@@ -102,10 +102,10 @@ export const ModelEducatorSection = () => {
       {/* 2. Visual 5-Step Journey Cards */}
       <div className="space-y-6">
         <div className="text-center">
-          <span className="text-xs font-bold uppercase tracking-widest text-[#C6A66B]">
+          <span className="text-xs font-bold uppercase tracking-widest text-[#B8864B]">
             The 5-Stage MysteryStay Protocol
           </span>
-          <h3 className="font-editorial text-2xl sm:text-3xl text-[#14251F] mt-1">
+          <h3 className="font-editorial text-2xl sm:text-3xl text-[#101418] mt-1">
             How Mystery Hotel Deals Work
           </h3>
         </div>
@@ -116,22 +116,22 @@ export const ModelEducatorSection = () => {
             return (
               <div
                 key={s.step}
-                className="group bg-white rounded-3xl p-6 border border-[#E4DFD5] shadow-luxury hover:border-[#C6A66B] transition-all flex flex-col justify-between space-y-4 luxury-card-hover relative overflow-hidden"
+                className="group bg-white rounded-3xl p-6 border border-[#DDD7CB] shadow-luxury hover:border-[#B8864B] transition-all flex flex-col justify-between space-y-4 luxury-card-hover relative overflow-hidden"
               >
                 {/* Step Pill */}
                 <div className="flex items-center justify-between">
-                  <div className="w-9 h-9 rounded-xl bg-[#14251F] text-[#C6A66B] flex items-center justify-center font-editorial text-base font-bold group-hover:scale-105 transition-transform">
+                  <div className="w-9 h-9 rounded-xl bg-[#101418] text-[#B8864B] flex items-center justify-center font-editorial text-base font-bold group-hover:scale-105 transition-transform">
                     {s.step}
                   </div>
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#8C6D32] bg-[#F4EEDA] px-2 py-0.5 rounded-full">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#8C6D32] bg-[#F3EBDC] px-2 py-0.5 rounded-full">
                     Stage {s.step}
                   </span>
                 </div>
 
                 <div className="space-y-2">
-                  <div className="flex items-center gap-1.5 text-[#14251F]">
-                    <Icon className="w-4 h-4 text-[#C6A66B] shrink-0" />
-                    <h4 className="font-editorial text-lg text-[#14251F] leading-snug">
+                  <div className="flex items-center gap-1.5 text-[#101418]">
+                    <Icon className="w-4 h-4 text-[#B8864B] shrink-0" />
+                    <h4 className="font-editorial text-lg text-[#101418] leading-snug">
                       {s.title}
                     </h4>
                   </div>
@@ -140,7 +140,7 @@ export const ModelEducatorSection = () => {
                   </p>
                 </div>
 
-                <div className="pt-3 border-t border-[#EFECE4] text-[10px] font-semibold text-[#0D8A5E]">
+                <div className="pt-3 border-t border-[#ECE8DF] text-[10px] font-semibold text-[#0E7C6B]">
                   {s.badge}
                 </div>
               </div>
@@ -150,12 +150,12 @@ export const ModelEducatorSection = () => {
       </div>
 
       {/* 3. Traditional OTA vs. MysteryStay Comparison Matrix */}
-      <div className="bg-white rounded-3xl border border-[#E4DFD5] shadow-luxury-lg overflow-hidden">
-        <div className="p-8 sm:p-10 border-b border-[#EFECE4] text-center space-y-2 bg-[#F8F6F0]/60">
-          <span className="text-xs font-bold uppercase tracking-widest text-[#C6A66B]">
+      <div className="bg-white rounded-3xl border border-[#DDD7CB] shadow-luxury-lg overflow-hidden">
+        <div className="p-8 sm:p-10 border-b border-[#ECE8DF] text-center space-y-2 bg-[#F6F4EF]/60">
+          <span className="text-xs font-bold uppercase tracking-widest text-[#B8864B]">
             Side-by-Side Comparison
           </span>
-          <h3 className="font-editorial text-3xl text-[#14251F]">
+          <h3 className="font-editorial text-3xl text-[#101418]">
             Traditional Hotel Booking vs. MysteryStay
           </h3>
           <p className="text-xs text-[#5A626A] max-w-xl mx-auto">
@@ -166,80 +166,80 @@ export const ModelEducatorSection = () => {
         <div className="overflow-x-auto">
           <table className="w-full text-left text-xs">
             <thead>
-              <tr className="bg-[#14251F] text-white">
+              <tr className="bg-[#101418] text-white">
                 <th className="py-4 px-6 text-xs font-bold uppercase tracking-wider w-1/3">
                   Booking Dimension
                 </th>
                 <th className="py-4 px-6 text-xs font-bold uppercase tracking-wider text-rose-300 w-1/3">
                   Traditional Booking Sites (Expedia, OTAs)
                 </th>
-                <th className="py-4 px-6 text-xs font-bold uppercase tracking-wider text-[#DFCA9E] w-1/3">
+                <th className="py-4 px-6 text-xs font-bold uppercase tracking-wider text-[#D9A76A] w-1/3">
                   MysteryStay Privé Model
                 </th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#EFECE4] text-[#1C1F24]">
-              <tr className="hover:bg-[#F8F6F0]/50 transition-colors">
+            <tbody className="divide-y divide-[#ECE8DF] text-[#1C1F24]">
+              <tr className="hover:bg-[#F6F4EF]/50 transition-colors">
                 <td className="py-4 px-6 font-semibold">Hotel Name Visibility</td>
                 <td className="py-4 px-6 text-[#5A626A]">
                   <span className="inline-flex items-center gap-1.5 text-rose-700">
                     <XCircle className="w-4 h-4 shrink-0" /> Public upfront on public search
                   </span>
                 </td>
-                <td className="py-4 px-6 font-bold text-[#14251F]">
-                  <span className="inline-flex items-center gap-1.5 text-[#0D8A5E]">
+                <td className="py-4 px-6 font-bold text-[#101418]">
+                  <span className="inline-flex items-center gap-1.5 text-[#0E7C6B]">
                     <CheckCircle2 className="w-4 h-4 shrink-0" /> Masked by clues; revealed upon payment
                   </span>
                 </td>
               </tr>
 
-              <tr className="hover:bg-[#F8F6F0]/50 transition-colors">
+              <tr className="hover:bg-[#F6F4EF]/50 transition-colors">
                 <td className="py-4 px-6 font-semibold">Pricing & Discounts</td>
                 <td className="py-4 px-6 text-[#5A626A]">
                   <span className="inline-flex items-center gap-1.5 text-rose-700">
                     <XCircle className="w-4 h-4 shrink-0" /> Full retail price (0%–10% typical promo)
                   </span>
                 </td>
-                <td className="py-4 px-6 font-bold text-[#14251F]">
-                  <span className="inline-flex items-center gap-1.5 text-[#0D8A5E]">
+                <td className="py-4 px-6 font-bold text-[#101418]">
+                  <span className="inline-flex items-center gap-1.5 text-[#0E7C6B]">
                     <CheckCircle2 className="w-4 h-4 shrink-0" /> 20% to 70% deep wholesale discounts
                   </span>
                 </td>
               </tr>
 
-              <tr className="hover:bg-[#F8F6F0]/50 transition-colors">
+              <tr className="hover:bg-[#F6F4EF]/50 transition-colors">
                 <td className="py-4 px-6 font-semibold">Inventory Nature</td>
                 <td className="py-4 px-6 text-[#5A626A]">
                   Standard public inventory
                 </td>
-                <td className="py-4 px-6 font-bold text-[#14251F]">
-                  <span className="inline-flex items-center gap-1.5 text-[#0D8A5E]">
+                <td className="py-4 px-6 font-bold text-[#101418]">
+                  <span className="inline-flex items-center gap-1.5 text-[#0E7C6B]">
                     <CheckCircle2 className="w-4 h-4 shrink-0" /> Perishable unsold suites that expire tonight
                   </span>
                 </td>
               </tr>
 
-              <tr className="hover:bg-[#F8F6F0]/50 transition-colors">
+              <tr className="hover:bg-[#F6F4EF]/50 transition-colors">
                 <td className="py-4 px-6 font-semibold">Hotel Rate-Parity Impact</td>
                 <td className="py-4 px-6 text-[#5A626A]">
                   <span className="inline-flex items-center gap-1.5 text-rose-700">
                     <XCircle className="w-4 h-4 shrink-0" /> Violates OTA contracts if discounted publicly
                   </span>
                 </td>
-                <td className="py-4 px-6 font-bold text-[#14251F]">
-                  <span className="inline-flex items-center gap-1.5 text-[#0D8A5E]">
+                <td className="py-4 px-6 font-bold text-[#101418]">
+                  <span className="inline-flex items-center gap-1.5 text-[#0E7C6B]">
                     <CheckCircle2 className="w-4 h-4 shrink-0" /> 100% compliant with zero brand damage
                   </span>
                 </td>
               </tr>
 
-              <tr className="hover:bg-[#F8F6F0]/50 transition-colors">
+              <tr className="hover:bg-[#F6F4EF]/50 transition-colors">
                 <td className="py-4 px-6 font-semibold">Double-Booking Guard</td>
                 <td className="py-4 px-6 text-[#5A626A]">
                   Asynchronous batch processing
                 </td>
-                <td className="py-4 px-6 font-bold text-[#14251F]">
-                  <span className="inline-flex items-center gap-1.5 text-[#0D8A5E]">
+                <td className="py-4 px-6 font-bold text-[#101418]">
+                  <span className="inline-flex items-center gap-1.5 text-[#0E7C6B]">
                     <CheckCircle2 className="w-4 h-4 shrink-0" /> Pessimistic row write lock (15-min hold)
                   </span>
                 </td>
@@ -253,21 +253,21 @@ export const ModelEducatorSection = () => {
       <div className="space-y-6">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <div>
-            <span className="text-xs font-bold uppercase tracking-widest text-[#C6A66B]">
+            <span className="text-xs font-bold uppercase tracking-widest text-[#B8864B]">
               Mutual Win-Win Dynamics
             </span>
-            <h3 className="font-editorial text-3xl text-[#14251F]">
+            <h3 className="font-editorial text-3xl text-[#101418]">
               Why Both Sides Win on MysteryStay
             </h3>
           </div>
 
-          <div className="flex items-center bg-[#F8F6F0] p-1 rounded-2xl border border-[#E4DFD5]">
+          <div className="flex items-center bg-[#F6F4EF] p-1 rounded-2xl border border-[#DDD7CB]">
             <button
               onClick={() => setActiveTab('travelers')}
               className={`px-4 py-2 rounded-xl text-xs font-bold transition-all ${
                 activeTab === 'travelers'
-                  ? 'bg-[#14251F] text-white shadow-md'
-                  : 'text-[#5A626A] hover:text-[#14251F]'
+                  ? 'bg-[#101418] text-white shadow-md'
+                  : 'text-[#5A626A] hover:text-[#101418]'
               }`}
             >
               For Travelers
@@ -276,8 +276,8 @@ export const ModelEducatorSection = () => {
               onClick={() => setActiveTab('hoteliers')}
               className={`px-4 py-2 rounded-xl text-xs font-bold transition-all ${
                 activeTab === 'hoteliers'
-                  ? 'bg-[#14251F] text-white shadow-md'
-                  : 'text-[#5A626A] hover:text-[#14251F]'
+                  ? 'bg-[#101418] text-white shadow-md'
+                  : 'text-[#5A626A] hover:text-[#101418]'
               }`}
             >
               For Hotel Partners
@@ -294,11 +294,11 @@ export const ModelEducatorSection = () => {
               exit={{ opacity: 0, y: -10 }}
               className="grid grid-cols-1 md:grid-cols-3 gap-6"
             >
-              <div className="bg-white rounded-3xl p-6 sm:p-8 border border-[#E4DFD5] shadow-luxury space-y-3">
-                <div className="w-10 h-10 rounded-xl bg-emerald-50 text-[#0D8A5E] flex items-center justify-center font-bold">
+              <div className="bg-white rounded-3xl p-6 sm:p-8 border border-[#DDD7CB] shadow-luxury space-y-3">
+                <div className="w-10 h-10 rounded-xl bg-emerald-50 text-[#0E7C6B] flex items-center justify-center font-bold">
                   <Percent className="w-5 h-5" />
                 </div>
-                <h4 className="font-editorial text-xl text-[#14251F]">
+                <h4 className="font-editorial text-xl text-[#101418]">
                   5-Star Suites for 3-Star Rates
                 </h4>
                 <p className="text-xs text-[#5A626A] leading-relaxed">
@@ -306,11 +306,11 @@ export const ModelEducatorSection = () => {
                 </p>
               </div>
 
-              <div className="bg-white rounded-3xl p-6 sm:p-8 border border-[#E4DFD5] shadow-luxury space-y-3">
+              <div className="bg-white rounded-3xl p-6 sm:p-8 border border-[#DDD7CB] shadow-luxury space-y-3">
                 <div className="w-10 h-10 rounded-xl bg-amber-50 text-[#8C6D32] flex items-center justify-center font-bold">
                   <Compass className="w-5 h-5" />
                 </div>
-                <h4 className="font-editorial text-xl text-[#14251F]">
+                <h4 className="font-editorial text-xl text-[#101418]">
                   Transparent Clues & Inclusions
                 </h4>
                 <p className="text-xs text-[#5A626A] leading-relaxed">
@@ -318,11 +318,11 @@ export const ModelEducatorSection = () => {
                 </p>
               </div>
 
-              <div className="bg-white rounded-3xl p-6 sm:p-8 border border-[#E4DFD5] shadow-luxury space-y-3">
-                <div className="w-10 h-10 rounded-xl bg-[#14251F] text-[#C6A66B] flex items-center justify-center font-bold">
+              <div className="bg-white rounded-3xl p-6 sm:p-8 border border-[#DDD7CB] shadow-luxury space-y-3">
+                <div className="w-10 h-10 rounded-xl bg-[#101418] text-[#B8864B] flex items-center justify-center font-bold">
                   <ShieldCheck className="w-5 h-5" />
                 </div>
-                <h4 className="font-editorial text-xl text-[#14251F]">
+                <h4 className="font-editorial text-xl text-[#101418]">
                   Pessimistic Hold & Safe Reveal
                 </h4>
                 <p className="text-xs text-[#5A626A] leading-relaxed">
@@ -338,8 +338,8 @@ export const ModelEducatorSection = () => {
               exit={{ opacity: 0, y: -10 }}
               className="grid grid-cols-1 md:grid-cols-3 gap-6"
             >
-              <div className="bg-[#14251F] text-white rounded-3xl p-6 sm:p-8 border border-[#C6A66B]/30 shadow-luxury space-y-3">
-                <div className="w-10 h-10 rounded-xl bg-white/10 text-[#C6A66B] flex items-center justify-center font-bold">
+              <div className="bg-[#101418] text-white rounded-3xl p-6 sm:p-8 border border-[#B8864B]/30 shadow-luxury space-y-3">
+                <div className="w-10 h-10 rounded-xl bg-white/10 text-[#B8864B] flex items-center justify-center font-bold">
                   <DollarSign className="w-5 h-5" />
                 </div>
                 <h4 className="font-editorial text-xl text-white">
@@ -350,8 +350,8 @@ export const ModelEducatorSection = () => {
                 </p>
               </div>
 
-              <div className="bg-[#14251F] text-white rounded-3xl p-6 sm:p-8 border border-[#C6A66B]/30 shadow-luxury space-y-3">
-                <div className="w-10 h-10 rounded-xl bg-white/10 text-[#C6A66B] flex items-center justify-center font-bold">
+              <div className="bg-[#101418] text-white rounded-3xl p-6 sm:p-8 border border-[#B8864B]/30 shadow-luxury space-y-3">
+                <div className="w-10 h-10 rounded-xl bg-white/10 text-[#B8864B] flex items-center justify-center font-bold">
                   <ShieldCheck className="w-5 h-5" />
                 </div>
                 <h4 className="font-editorial text-xl text-white">
@@ -362,8 +362,8 @@ export const ModelEducatorSection = () => {
                 </p>
               </div>
 
-              <div className="bg-[#14251F] text-white rounded-3xl p-6 sm:p-8 border border-[#C6A66B]/30 shadow-luxury space-y-3">
-                <div className="w-10 h-10 rounded-xl bg-white/10 text-[#C6A66B] flex items-center justify-center font-bold">
+              <div className="bg-[#101418] text-white rounded-3xl p-6 sm:p-8 border border-[#B8864B]/30 shadow-luxury space-y-3">
+                <div className="w-10 h-10 rounded-xl bg-white/10 text-[#B8864B] flex items-center justify-center font-bold">
                   <Lock className="w-5 h-5" />
                 </div>
                 <h4 className="font-editorial text-xl text-white">
@@ -395,8 +395,8 @@ export const ModelEducatorSection = () => {
                 onClick={() => setActiveModalStep(s.step)}
                 className={`px-3 py-1.5 rounded-xl font-bold transition-all text-xs whitespace-nowrap ${
                   activeModalStep === s.step
-                    ? 'bg-[#14251F] text-white shadow-md'
-                    : 'bg-[#F8F6F0] text-[#5A626A] hover:bg-[#EFECE4]'
+                    ? 'bg-[#101418] text-white shadow-md'
+                    : 'bg-[#F6F4EF] text-[#5A626A] hover:bg-[#ECE8DF]'
                 }`}
               >
                 Step {s.step}: {s.title.split(' ')[0]}
@@ -409,15 +409,15 @@ export const ModelEducatorSection = () => {
             const current = STEPS.find((s) => s.step === activeModalStep) || STEPS[0];
             const Icon = current.icon;
             return (
-              <div className="bg-[#F8F6F0] rounded-2xl p-6 border border-[#E4DFD5] space-y-4">
+              <div className="bg-[#F6F4EF] rounded-2xl p-6 border border-[#DDD7CB] space-y-4">
                 <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-2 text-sm font-bold text-[#14251F]">
-                    <div className="w-8 h-8 rounded-lg bg-[#C6A66B] text-[#14251F] flex items-center justify-center font-editorial font-bold">
+                  <div className="flex items-center gap-2 text-sm font-bold text-[#101418]">
+                    <div className="w-8 h-8 rounded-lg bg-[#B8864B] text-[#101418] flex items-center justify-center font-editorial font-bold">
                       {current.step}
                     </div>
                     <span>{current.title}</span>
                   </div>
-                  <span className="text-[10px] font-bold text-[#0D8A5E] bg-emerald-50 px-2.5 py-1 rounded-full">
+                  <span className="text-[10px] font-bold text-[#0E7C6B] bg-emerald-50 px-2.5 py-1 rounded-full">
                     {current.badge}
                   </span>
                 </div>
@@ -434,7 +434,7 @@ export const ModelEducatorSection = () => {
             <button
               onClick={() => setActiveModalStep((prev) => Math.max(1, prev - 1))}
               disabled={activeModalStep === 1}
-              className="px-4 py-2 rounded-xl border border-[#E4DFD5] text-[#5A626A] disabled:opacity-40"
+              className="px-4 py-2 rounded-xl border border-[#DDD7CB] text-[#5A626A] disabled:opacity-40"
             >
               Previous Step
             </button>
@@ -442,14 +442,14 @@ export const ModelEducatorSection = () => {
             {activeModalStep < 5 ? (
               <button
                 onClick={() => setActiveModalStep((prev) => Math.min(5, prev + 1))}
-                className="px-5 py-2 rounded-xl bg-[#14251F] text-white font-bold inline-flex items-center gap-1.5"
+                className="px-5 py-2 rounded-xl bg-[#101418] text-white font-bold inline-flex items-center gap-1.5"
               >
                 Next Step <ArrowRight className="w-3.5 h-3.5" />
               </button>
             ) : (
               <button
                 onClick={() => setShowWalkthroughModal(false)}
-                className="px-5 py-2 rounded-xl bg-[#C6A66B] text-[#14251F] font-bold uppercase tracking-wider"
+                className="px-5 py-2 rounded-xl bg-[#B8864B] text-[#101418] font-bold uppercase tracking-wider"
               >
                 Got It! Explore Deals
               </button>

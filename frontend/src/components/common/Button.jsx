@@ -11,14 +11,14 @@ export const Button = ({
   className = '',
   ...props
 }) => {
-  const baseStyles = 'inline-flex items-center justify-center font-medium transition-all duration-200 active:scale-[0.98] disabled:opacity-50 disabled:pointer-events-none rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A66B]/50';
+  const baseStyles = 'inline-flex items-center justify-center font-medium transition-all duration-200 active:scale-[0.98] disabled:opacity-50 disabled:pointer-events-none rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B8864B]/50';
 
   const variants = {
-    primary: 'bg-[#C6A66B] hover:bg-[#B5955A] text-[#14251F] font-semibold shadow-luxury-gold',
-    navy: 'bg-[#14251F] hover:bg-[#1A2F27] text-[#F8F6F0] font-medium shadow-luxury',
-    secondary: 'bg-[#EFECE4] hover:bg-[#E4DFD5] text-[#14251F]',
-    outline: 'border border-[#14251F]/20 hover:border-[#14251F] text-[#14251F] bg-transparent',
-    ghost: 'text-[#14251F] hover:bg-[#14251F]/5 bg-transparent',
+    primary: 'bg-[#B8864B] hover:bg-[#9E703B] text-[#101418] font-semibold shadow-luxury-gold',
+    navy: 'bg-[#101418] hover:bg-[#1A2F27] text-[#F6F4EF] font-medium shadow-luxury',
+    secondary: 'bg-[#ECE8DF] hover:bg-[#DDD7CB] text-[#101418]',
+    outline: 'border border-[#101418]/20 hover:border-[#101418] text-[#101418] bg-transparent',
+    ghost: 'text-[#101418] hover:bg-[#101418]/5 bg-transparent',
     danger: 'bg-rose-600 hover:bg-rose-700 text-white'
   };
 

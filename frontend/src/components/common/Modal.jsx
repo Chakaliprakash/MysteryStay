@@ -34,7 +34,7 @@ export const Modal = ({
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onClick={onClose}
-            className="fixed inset-0 bg-[#0C1814]/60 backdrop-blur-sm transition-opacity"
+            className="fixed inset-0 bg-[#0B0E11]/60 backdrop-blur-sm transition-opacity"
           />
 
           {/* Modal Surface */}
@@ -43,13 +43,13 @@ export const Modal = ({
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.96, y: 12 }}
             transition={{ type: 'spring', damping: 25, stiffness: 300 }}
-            className={`relative w-full ${maxWidth} bg-white rounded-3xl border border-[#E4DFD5] shadow-2xl p-6 sm:p-8 z-10 overflow-hidden`}
+            className={`relative w-full ${maxWidth} bg-white rounded-3xl border border-[#DDD7CB] shadow-2xl p-6 sm:p-8 z-10 overflow-hidden`}
           >
             {/* Header */}
-            <div className="flex items-start justify-between pb-4 border-b border-[#EFECE4] mb-6">
+            <div className="flex items-start justify-between pb-4 border-b border-[#ECE8DF] mb-6">
               <div>
                 {title && (
-                  <h3 className="font-editorial text-2xl font-normal text-[#14251F]">
+                  <h3 className="font-editorial text-2xl font-normal text-[#101418]">
                     {title}
                   </h3>
                 )}
@@ -59,7 +59,7 @@ export const Modal = ({
               </div>
               <button
                 onClick={onClose}
-                className="p-1.5 rounded-full hover:bg-[#EFECE4] text-[#5A626A] transition-colors"
+                className="p-1.5 rounded-full hover:bg-[#ECE8DF] text-[#5A626A] transition-colors"
                 aria-label="Close modal"
               >
                 <X className="w-5 h-5" />

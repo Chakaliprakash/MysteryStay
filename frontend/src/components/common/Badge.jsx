@@ -8,11 +8,11 @@ export const Badge = ({
   icon = true
 }) => {
   const styles = {
-    mystery: 'bg-[#14251F] text-[#F8F6F0] border border-[#C6A66B]/30',
-    discount: 'bg-[#0D8A5E] text-white font-semibold',
-    gold: 'bg-[#F4EEDA] text-[#8C6D32] border border-[#C6A66B]/40 font-semibold',
+    mystery: 'bg-[#101418] text-[#F6F4EF] border border-[#B8864B]/30',
+    discount: 'bg-[#0E7C6B] text-white font-semibold',
+    gold: 'bg-[#F3EBDC] text-[#8C6D32] border border-[#B8864B]/40 font-semibold',
     verified: 'bg-emerald-50 text-emerald-800 border border-emerald-200',
-    neutral: 'bg-[#EFECE4] text-[#5A626A]'
+    neutral: 'bg-[#ECE8DF] text-[#5A626A]'
   };
 
   const icons = {

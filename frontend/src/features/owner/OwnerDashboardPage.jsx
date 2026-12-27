@@ -89,24 +89,24 @@ export const OwnerDashboardPage = () => {
   };
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-8 py-10 space-y-10">
+    <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14 py-10 space-y-10">
       {/* Partner Studio Header */}
-      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-[#E4DFD5]">
+      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-[#DDD7CB]">
         <div>
-          <span className="text-xs font-bold uppercase tracking-widest text-[#C6A66B]">
+          <span className="text-xs font-bold uppercase tracking-widest text-[#B8864B]">
             Haute Hospitality Partner Studio
           </span>
-          <h1 className="font-editorial text-4xl text-[#14251F]">
+          <h1 className="font-editorial text-4xl text-[#101418]">
             Hotelier Revenue & Yield Console
           </h1>
           <p className="text-xs text-[#5A626A] mt-1">
-            Partner Lead & Platform Owner: <strong className="text-[#14251F]">Prakash Chakali</strong> • Rate Parity Compliant
+            Partner Lead & Platform Owner: <strong className="text-[#101418]">Prakash Chakali</strong> • Rate Parity Compliant
           </p>
         </div>
 
         <button
           onClick={() => setShowNewDealModal(true)}
-          className="px-4 py-2.5 bg-[#C6A66B] hover:bg-[#B5955A] text-[#14251F] font-bold text-xs uppercase tracking-wider rounded-xl transition-all shadow-luxury-gold flex items-center gap-2"
+          className="px-4 py-2.5 bg-[#B8864B] hover:bg-[#9E703B] text-[#101418] font-bold text-xs uppercase tracking-wider rounded-xl transition-all shadow-luxury-gold flex items-center gap-2"
         >
           <Plus className="w-4 h-4" /> Publish Mystery Deal
         </button>
@@ -114,56 +114,56 @@ export const OwnerDashboardPage = () => {
 
       {/* KPI Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div className="bg-white p-6 rounded-3xl border border-[#E4DFD5] shadow-luxury space-y-2">
+        <div className="bg-white p-6 rounded-3xl border border-[#DDD7CB] shadow-luxury space-y-2">
           <div className="flex justify-between items-center text-[#5A626A] text-xs font-bold uppercase tracking-wider">
             <span>Perishable Revenue</span>
-            <DollarSign className="w-4 h-4 text-[#0D8A5E]" />
+            <DollarSign className="w-4 h-4 text-[#0E7C6B]" />
           </div>
-          <div className="font-editorial text-3xl text-[#14251F]">$29,600</div>
-          <div className="text-[11px] text-[#0D8A5E] font-semibold flex items-center gap-1">
+          <div className="font-editorial text-3xl text-[#101418]">$29,600</div>
+          <div className="text-[11px] text-[#0E7C6B] font-semibold flex items-center gap-1">
             <TrendingUp className="w-3.5 h-3.5" /> +24% vs. published OTA channel
           </div>
         </div>
 
-        <div className="bg-white p-6 rounded-3xl border border-[#E4DFD5] shadow-luxury space-y-2">
+        <div className="bg-white p-6 rounded-3xl border border-[#DDD7CB] shadow-luxury space-y-2">
           <div className="flex justify-between items-center text-[#5A626A] text-xs font-bold uppercase tracking-wider">
             <span>Occupancy Yield</span>
-            <Bed className="w-4 h-4 text-[#C6A66B]" />
+            <Bed className="w-4 h-4 text-[#B8864B]" />
           </div>
-          <div className="font-editorial text-3xl text-[#14251F]">86.4%</div>
-          <div className="text-[11px] text-[#0D8A5E] font-semibold flex items-center gap-1">
+          <div className="font-editorial text-3xl text-[#101418]">86.4%</div>
+          <div className="text-[11px] text-[#0E7C6B] font-semibold flex items-center gap-1">
             <TrendingUp className="w-3.5 h-3.5" /> +14.2% unsold room fill rate
           </div>
         </div>
 
-        <div className="bg-white p-6 rounded-3xl border border-[#E4DFD5] shadow-luxury space-y-2">
+        <div className="bg-white p-6 rounded-3xl border border-[#DDD7CB] shadow-luxury space-y-2">
           <div className="flex justify-between items-center text-[#5A626A] text-xs font-bold uppercase tracking-wider">
             <span>Active Mystery Deals</span>
-            <Sparkles className="w-4 h-4 text-[#C6A66B]" />
+            <Sparkles className="w-4 h-4 text-[#B8864B]" />
           </div>
-          <div className="font-editorial text-3xl text-[#14251F]">4 Deals</div>
+          <div className="font-editorial text-3xl text-[#101418]">4 Deals</div>
           <div className="text-[11px] text-[#5A626A]">100% Rate parity safe</div>
         </div>
 
-        <div className="bg-white p-6 rounded-3xl border border-[#E4DFD5] shadow-luxury space-y-2">
+        <div className="bg-white p-6 rounded-3xl border border-[#DDD7CB] shadow-luxury space-y-2">
           <div className="flex justify-between items-center text-[#5A626A] text-xs font-bold uppercase tracking-wider">
             <span>Zero Brand Damage</span>
-            <CheckCircle2 className="w-4 h-4 text-[#0D8A5E]" />
+            <CheckCircle2 className="w-4 h-4 text-[#0E7C6B]" />
           </div>
-          <div className="font-editorial text-3xl text-[#14251F]">100% Masked</div>
+          <div className="font-editorial text-3xl text-[#101418]">100% Masked</div>
           <div className="text-[11px] text-[#5A626A]">Identity unmasked only post-pay</div>
         </div>
       </div>
 
       {/* Analytics Charts */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
-        <div className="lg:col-span-8 bg-white p-6 sm:p-8 rounded-3xl border border-[#E4DFD5] shadow-luxury space-y-4">
+        <div className="lg:col-span-8 bg-white p-6 sm:p-8 rounded-3xl border border-[#DDD7CB] shadow-luxury space-y-4">
           <div className="flex justify-between items-center">
             <div>
-              <h3 className="font-editorial text-2xl text-[#14251F]">Revenue Yield by Day</h3>
+              <h3 className="font-editorial text-2xl text-[#101418]">Revenue Yield by Day</h3>
               <p className="text-xs text-[#5A626A]">Daily incremental revenue from mystery bookings</p>
             </div>
-            <span className="text-xs font-bold text-[#0D8A5E] bg-emerald-50 px-2.5 py-1 rounded-full">
+            <span className="text-xs font-bold text-[#0E7C6B] bg-emerald-50 px-2.5 py-1 rounded-full">
               7-Day Run Rate
             </span>
           </div>
@@ -172,33 +172,33 @@ export const OwnerDashboardPage = () => {
               <AreaChart data={REVENUE_DATA}>
                 <defs>
                   <linearGradient id="colorRev" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="5%" stopColor="#C6A66B" stopOpacity={0.4} />
-                    <stop offset="95%" stopColor="#C6A66B" stopOpacity={0} />
+                    <stop offset="5%" stopColor="#B8864B" stopOpacity={0.4} />
+                    <stop offset="95%" stopColor="#B8864B" stopOpacity={0} />
                   </linearGradient>
                 </defs>
-                <CartesianGrid strokeDasharray="3 3" stroke="#EFECE4" />
+                <CartesianGrid strokeDasharray="3 3" stroke="#ECE8DF" />
                 <XAxis dataKey="day" stroke="#5A626A" fontSize={12} />
                 <YAxis stroke="#5A626A" fontSize={12} />
                 <Tooltip />
-                <Area type="monotone" dataKey="revenue" stroke="#C6A66B" strokeWidth={3} fillOpacity={1} fill="url(#colorRev)" />
+                <Area type="monotone" dataKey="revenue" stroke="#B8864B" strokeWidth={3} fillOpacity={1} fill="url(#colorRev)" />
               </AreaChart>
             </ResponsiveContainer>
           </div>
         </div>
 
-        <div className="lg:col-span-4 bg-white p-6 sm:p-8 rounded-3xl border border-[#E4DFD5] shadow-luxury space-y-4">
+        <div className="lg:col-span-4 bg-white p-6 sm:p-8 rounded-3xl border border-[#DDD7CB] shadow-luxury space-y-4">
           <div>
-            <h3 className="font-editorial text-2xl text-[#14251F]">Occupancy %</h3>
+            <h3 className="font-editorial text-2xl text-[#101418]">Occupancy %</h3>
             <p className="text-xs text-[#5A626A]">Overall suite fill percentage</p>
           </div>
           <div className="h-64 w-full pt-4">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={REVENUE_DATA}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#EFECE4" />
+                <CartesianGrid strokeDasharray="3 3" stroke="#ECE8DF" />
                 <XAxis dataKey="day" stroke="#5A626A" fontSize={12} />
                 <YAxis stroke="#5A626A" fontSize={12} />
                 <Tooltip />
-                <Bar dataKey="occupancy" fill="#14251F" radius={[6, 6, 0, 0]} />
+                <Bar dataKey="occupancy" fill="#101418" radius={[6, 6, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -206,22 +206,22 @@ export const OwnerDashboardPage = () => {
       </div>
 
       {/* Published Properties & Deals */}
-      <div className="bg-white rounded-3xl border border-[#E4DFD5] p-6 sm:p-8 shadow-luxury space-y-6">
-        <h3 className="font-editorial text-2xl text-[#14251F]">
+      <div className="bg-white rounded-3xl border border-[#DDD7CB] p-6 sm:p-8 shadow-luxury space-y-6">
+        <h3 className="font-editorial text-2xl text-[#101418]">
           Managed Partner Properties
         </h3>
-        <div className="divide-y divide-[#EFECE4] text-xs">
+        <div className="divide-y divide-[#ECE8DF] text-xs">
           <div className="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <div>
               <div className="flex items-center gap-2">
-                <span className="font-bold text-sm text-[#14251F]">The Confidential Palace</span>
+                <span className="font-bold text-sm text-[#101418]">The Confidential Palace</span>
                 <span className="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 text-[10px] font-bold">
                   VERIFIED 5-STAR
                 </span>
               </div>
               <p className="text-[#5A626A] mt-0.5">12 Royal Enclave, Bandra West, Mumbai • 5 Star Luxury</p>
             </div>
-            <div className="flex items-center gap-4 text-[#14251F] font-semibold">
+            <div className="flex items-center gap-4 text-[#101418] font-semibold">
               <span>Active Deals: 2</span>
               <span>10 Rooms/Day Available</span>
             </div>
@@ -247,7 +247,7 @@ export const OwnerDashboardPage = () => {
               value={dealTitle}
               onChange={(e) => setDealTitle(e.target.value)}
               placeholder="e.g. 5-Star Waterfront Splendor in Bandra"
-              className="w-full p-3 bg-[#F8F6F0] rounded-xl border border-[#E4DFD5] font-semibold text-[#14251F]"
+              className="w-full p-3 bg-[#F6F4EF] rounded-xl border border-[#DDD7CB] font-semibold text-[#101418]"
             />
           </div>
 
@@ -261,7 +261,7 @@ export const OwnerDashboardPage = () => {
               value={descriptionClues}
               onChange={(e) => setDescriptionClues(e.target.value)}
               placeholder="Describe amenities and views without revealing your exact brand name..."
-              className="w-full p-3 bg-[#F8F6F0] rounded-xl border border-[#E4DFD5] font-semibold text-[#14251F]"
+              className="w-full p-3 bg-[#F6F4EF] rounded-xl border border-[#DDD7CB] font-semibold text-[#101418]"
             />
           </div>
 
@@ -274,7 +274,7 @@ export const OwnerDashboardPage = () => {
                 type="number"
                 value={originalPrice}
                 onChange={(e) => setOriginalPrice(Number(e.target.value))}
-                className="w-full p-3 bg-[#F8F6F0] rounded-xl border border-[#E4DFD5] font-semibold text-[#14251F]"
+                className="w-full p-3 bg-[#F6F4EF] rounded-xl border border-[#DDD7CB] font-semibold text-[#101418]"
               />
             </div>
             <div>
@@ -288,26 +288,26 @@ export const OwnerDashboardPage = () => {
                 step="5"
                 value={discountPercent}
                 onChange={(e) => setDiscountPercent(Number(e.target.value))}
-                className="w-full accent-[#C6A66B] mt-3"
+                className="w-full accent-[#B8864B] mt-3"
               />
             </div>
           </div>
 
-          <div className="p-4 bg-[#14251F] text-white rounded-2xl flex justify-between items-center">
+          <div className="p-4 bg-[#101418] text-white rounded-2xl flex justify-between items-center">
             <div>
-              <span className="text-[10px] text-[#C6A66B] uppercase font-bold block">
+              <span className="text-[10px] text-[#B8864B] uppercase font-bold block">
                 Calculated Wholesale Rate
               </span>
               <span className="font-editorial text-2xl">${calculatedMysteryPrice} / night</span>
             </div>
-            <span className="text-xs text-[#0D8A5E] bg-white/10 px-2.5 py-1 rounded-full font-bold">
+            <span className="text-xs text-[#0E7C6B] bg-white/10 px-2.5 py-1 rounded-full font-bold">
               {discountPercent}% Secret Discount
             </span>
           </div>
 
           <button
             type="submit"
-            className="w-full py-4 bg-[#C6A66B] hover:bg-[#B5955A] text-[#14251F] font-bold text-xs uppercase tracking-wider rounded-2xl transition-all shadow-luxury-gold"
+            className="w-full py-4 bg-[#B8864B] hover:bg-[#9E703B] text-[#101418] font-bold text-xs uppercase tracking-wider rounded-2xl transition-all shadow-luxury-gold"
           >
             Submit for Publication
           </button>

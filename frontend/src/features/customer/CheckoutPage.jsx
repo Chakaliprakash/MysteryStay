@@ -67,9 +67,9 @@ export const CheckoutPage = () => {
   if (!deal) {
     return (
       <div className="max-w-xl mx-auto px-4 py-20 text-center space-y-4">
-        <h2 className="font-editorial text-3xl text-[#14251F]">No Reservation Session Active</h2>
+        <h2 className="font-editorial text-3xl text-[#101418]">No Reservation Session Active</h2>
         <p className="text-xs text-[#5A626A]">Please select a mystery deal first to initiate checkout.</p>
-        <Link to="/search" className="inline-block px-4 py-2 bg-[#14251F] text-white rounded-xl text-xs font-semibold">
+        <Link to="/v1/hotels" className="inline-block px-4 py-2 bg-[#101418] text-white rounded-xl text-xs font-semibold">
           Explore Deals
         </Link>
       </div>
@@ -292,20 +292,20 @@ export const CheckoutPage = () => {
   };
 
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-8 py-10 space-y-8">
+    <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14 py-10 space-y-8">
       {/* Step Indicator */}
-      <div className="flex items-center justify-between pb-6 border-b border-[#E4DFD5]">
+      <div className="flex items-center justify-between pb-6 border-b border-[#DDD7CB]">
         <div>
-          <span className="text-xs font-bold uppercase tracking-widest text-[#C6A66B]">
+          <span className="text-xs font-bold uppercase tracking-widest text-[#B8864B]">
             Guaranteed Reservation Hold
           </span>
-          <h1 className="font-editorial text-3xl text-[#14251F]">
+          <h1 className="font-editorial text-3xl text-[#101418]">
             {step === 4 ? 'Identity Unmasked: Confirmed Stay' : 'Checkout & Lock Suite'}
           </h1>
         </div>
 
         {step < 4 && (
-          <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#14251F] text-[#C6A66B] text-xs font-bold shadow-luxury">
+          <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#101418] text-[#B8864B] text-xs font-bold shadow-luxury">
             <Clock className="w-3.5 h-3.5 animate-spin" />
             <span>Lock Expires: {formatTimer(secondsRemaining)}</span>
           </div>
@@ -315,8 +315,8 @@ export const CheckoutPage = () => {
       {/* STEP 1: GUEST DETAILS & RESERVATION CONFIRMATION */}
       {step === 1 && (
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
-          <div className="md:col-span-7 bg-white rounded-3xl border border-[#E4DFD5] p-6 sm:p-8 space-y-6 shadow-luxury">
-            <h2 className="font-editorial text-2xl text-[#14251F]">
+          <div className="md:col-span-7 bg-white rounded-3xl border border-[#DDD7CB] p-6 sm:p-8 space-y-6 shadow-luxury">
+            <h2 className="font-editorial text-2xl text-[#101418]">
               Primary Guest Information
             </h2>
 
@@ -329,7 +329,7 @@ export const CheckoutPage = () => {
                   type="text"
                   value={guestName}
                   onChange={(e) => setGuestName(e.target.value)}
-                  className="w-full p-3 bg-[#F8F6F0] rounded-xl border border-[#E4DFD5] text-[#14251F] font-semibold focus:outline-none focus:border-[#C6A66B]"
+                  className="w-full p-3 bg-[#F6F4EF] rounded-xl border border-[#DDD7CB] text-[#101418] font-semibold focus:outline-none focus:border-[#B8864B]"
                 />
               </div>
 
@@ -342,7 +342,7 @@ export const CheckoutPage = () => {
                     type="email"
                     value={guestEmail}
                     onChange={(e) => setGuestEmail(e.target.value)}
-                    className="w-full p-3 bg-[#F8F6F0] rounded-xl border border-[#E4DFD5] text-[#14251F] font-semibold focus:outline-none focus:border-[#C6A66B]"
+                    className="w-full p-3 bg-[#F6F4EF] rounded-xl border border-[#DDD7CB] text-[#101418] font-semibold focus:outline-none focus:border-[#B8864B]"
                   />
                 </div>
                 <div>
@@ -353,7 +353,7 @@ export const CheckoutPage = () => {
                     type="tel"
                     value={guestPhone}
                     onChange={(e) => setGuestPhone(e.target.value)}
-                    className="w-full p-3 bg-[#F8F6F0] rounded-xl border border-[#E4DFD5] text-[#14251F] font-semibold focus:outline-none focus:border-[#C6A66B]"
+                    className="w-full p-3 bg-[#F6F4EF] rounded-xl border border-[#DDD7CB] text-[#101418] font-semibold focus:outline-none focus:border-[#B8864B]"
                   />
                 </div>
               </div>
@@ -366,7 +366,7 @@ export const CheckoutPage = () => {
                   value={specialRequests}
                   onChange={(e) => setSpecialRequests(e.target.value)}
                   rows="2"
-                  className="w-full p-3 bg-[#F8F6F0] rounded-xl border border-[#E4DFD5] text-[#14251F] font-semibold focus:outline-none focus:border-[#C6A66B]"
+                  className="w-full p-3 bg-[#F6F4EF] rounded-xl border border-[#DDD7CB] text-[#101418] font-semibold focus:outline-none focus:border-[#B8864B]"
                 />
               </div>
             </div>
@@ -374,7 +374,7 @@ export const CheckoutPage = () => {
             <button
               onClick={handleInitiateHold}
               disabled={loading}
-              className="w-full py-4 bg-[#C6A66B] hover:bg-[#B5955A] text-[#14251F] font-bold text-xs uppercase tracking-wider rounded-2xl transition-all shadow-luxury-gold flex items-center justify-center gap-2"
+              className="w-full py-4 bg-[#B8864B] hover:bg-[#9E703B] text-[#101418] font-bold text-xs uppercase tracking-wider rounded-2xl transition-all shadow-luxury-gold flex items-center justify-center gap-2"
             >
               {loading ? 'Acquiring Pessimistic Hold...' : 'Lock Room & Proceed to Payment'}
               <ArrowRight className="w-4 h-4" />
@@ -382,28 +382,28 @@ export const CheckoutPage = () => {
           </div>
 
           {/* Right Summary */}
-          <div className="md:col-span-5 bg-[#F8F6F0] rounded-3xl border border-[#E4DFD5] p-6 space-y-4">
-            <h3 className="font-editorial text-xl text-[#14251F]">Reservation Summary</h3>
+          <div className="md:col-span-5 bg-[#F6F4EF] rounded-3xl border border-[#DDD7CB] p-6 space-y-4">
+            <h3 className="font-editorial text-xl text-[#101418]">Reservation Summary</h3>
             <div className="text-xs space-y-2 text-[#5A626A]">
               <div className="flex justify-between">
                 <span>Deal</span>
-                <span className="font-bold text-[#14251F]">{deal.mysteryTitle}</span>
+                <span className="font-bold text-[#101418]">{deal.mysteryTitle}</span>
               </div>
               <div className="flex justify-between">
                 <span>Dates</span>
-                <span className="font-bold text-[#14251F]">{checkIn} → {checkOut} ({nights} nights)</span>
+                <span className="font-bold text-[#101418]">{checkIn} → {checkOut} ({nights} nights)</span>
               </div>
               <div className="flex justify-between">
                 <span>Occupancy</span>
-                <span className="font-bold text-[#14251F]">{rooms} Suite, {adults} Guests</span>
+                <span className="font-bold text-[#101418]">{rooms} Suite, {adults} Guests</span>
               </div>
-              <div className="flex justify-between pt-3 border-t border-[#E4DFD5] text-base font-bold text-[#14251F]">
+              <div className="flex justify-between pt-3 border-t border-[#DDD7CB] text-base font-bold text-[#101418]">
                 <span>Total Due</span>
                 <span>${subtotal.toFixed(2)}</span>
               </div>
             </div>
-            <div className="p-3 bg-white rounded-xl border border-[#E4DFD5] text-[11px] text-[#5A626A] flex items-center gap-2">
-              <Lock className="w-4 h-4 text-[#C6A66B] shrink-0" />
+            <div className="p-3 bg-white rounded-xl border border-[#DDD7CB] text-[11px] text-[#5A626A] flex items-center gap-2">
+              <Lock className="w-4 h-4 text-[#B8864B] shrink-0" />
               <span>Identity unmasked immediately following successful payment.</span>
             </div>
           </div>
@@ -414,19 +414,19 @@ export const CheckoutPage = () => {
       {step === 3 && (
         <div className="max-w-2xl mx-auto space-y-6">
           {/* Method Tabs */}
-          <div className="bg-[#EFECE4] p-1.5 rounded-2xl grid grid-cols-2 gap-2">
+          <div className="bg-[#ECE8DF] p-1.5 rounded-2xl grid grid-cols-2 gap-2">
             <button
               type="button"
               onClick={() => setSelectedMethod('UPI_QR')}
               className={`py-3 px-4 rounded-xl text-xs font-bold flex items-center justify-center gap-2.5 transition-all ${
                 selectedMethod === 'UPI_QR'
-                  ? 'bg-[#14251F] text-white shadow-luxury'
-                  : 'text-[#5A626A] hover:text-[#14251F]'
+                  ? 'bg-[#101418] text-white shadow-luxury'
+                  : 'text-[#5A626A] hover:text-[#101418]'
               }`}
             >
-              <QrCode className="w-4 h-4 text-[#C6A66B]" />
+              <QrCode className="w-4 h-4 text-[#B8864B]" />
               <span>UPI Scan & Pay</span>
-              <span className="hidden sm:inline-block bg-[#0D8A5E] text-white text-[9px] px-1.5 py-0.5 rounded-full font-bold">
+              <span className="hidden sm:inline-block bg-[#0E7C6B] text-white text-[9px] px-1.5 py-0.5 rounded-full font-bold">
                 Zero Fees
               </span>
             </button>
@@ -436,13 +436,13 @@ export const CheckoutPage = () => {
               onClick={() => setSelectedMethod('RAZORPAY_CARD')}
               className={`py-3 px-4 rounded-xl text-xs font-bold flex items-center justify-center gap-2.5 transition-all ${
                 selectedMethod === 'RAZORPAY_CARD'
-                  ? 'bg-[#14251F] text-white shadow-luxury'
-                  : 'text-[#5A626A] hover:text-[#14251F]'
+                  ? 'bg-[#101418] text-white shadow-luxury'
+                  : 'text-[#5A626A] hover:text-[#101418]'
               }`}
             >
-              <CreditCard className="w-4 h-4 text-[#C6A66B]" />
+              <CreditCard className="w-4 h-4 text-[#B8864B]" />
               <span>Credit / Debit Card</span>
-              <span className="hidden sm:inline-block bg-[#E4DFD5] text-[#14251F] text-[9px] px-1.5 py-0.5 rounded-full font-bold">
+              <span className="hidden sm:inline-block bg-[#DDD7CB] text-[#101418] text-[9px] px-1.5 py-0.5 rounded-full font-bold">
                 Sandbox
               </span>
             </button>
@@ -450,27 +450,27 @@ export const CheckoutPage = () => {
 
           {/* TAB 1: UPI SCAN & PAY PANEL */}
           {selectedMethod === 'UPI_QR' && (
-            <div className="bg-white rounded-3xl border border-[#E4DFD5] p-6 sm:p-8 space-y-6 shadow-luxury-lg">
+            <div className="bg-white rounded-3xl border border-[#DDD7CB] p-6 sm:p-8 space-y-6 shadow-luxury-lg">
               {/* Header */}
-              <div className="flex items-center justify-between pb-4 border-b border-[#EFECE4]">
+              <div className="flex items-center justify-between pb-4 border-b border-[#ECE8DF]">
                 <div>
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#C6A66B] block">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#B8864B] block">
                     Instant Bank Transfer
                   </span>
-                  <h3 className="font-editorial text-2xl text-[#14251F]">
+                  <h3 className="font-editorial text-2xl text-[#101418]">
                     UPI QR Payment
                   </h3>
                 </div>
-                <div className="flex items-center gap-1.5 bg-emerald-50 text-[#0D8A5E] px-3 py-1 rounded-full text-xs font-bold">
+                <div className="flex items-center gap-1.5 bg-emerald-50 text-[#0E7C6B] px-3 py-1 rounded-full text-xs font-bold">
                   <ShieldCheck className="w-3.5 h-3.5" />
                   <span>NPCI Encrypted</span>
                 </div>
               </div>
 
               {/* Dynamic Amount Banner */}
-              <div className="bg-[#14251F] text-white p-5 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div className="bg-[#101418] text-white p-5 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <div>
-                  <span className="text-[10px] text-[#C6A66B] font-bold uppercase tracking-wider block">
+                  <span className="text-[10px] text-[#B8864B] font-bold uppercase tracking-wider block">
                     Total Amount Due
                   </span>
                   <div className="text-3xl font-editorial font-bold text-white">
@@ -482,7 +482,7 @@ export const CheckoutPage = () => {
                 </div>
 
                 <div className="text-right">
-                  <span className="text-[10px] text-[#C6A66B] font-bold uppercase tracking-wider block">
+                  <span className="text-[10px] text-[#B8864B] font-bold uppercase tracking-wider block">
                     Payee Account
                   </span>
                   <div className="text-sm font-semibold text-white">
@@ -495,8 +495,8 @@ export const CheckoutPage = () => {
               </div>
 
               {/* Center Scannable QR Card */}
-              <div className="flex flex-col items-center justify-center p-6 bg-[#F8F6F0] rounded-2xl border border-[#E4DFD5] space-y-4">
-                <div className="p-4 bg-white rounded-2xl shadow-luxury border-2 border-[#C6A66B]/60 inline-block relative">
+              <div className="flex flex-col items-center justify-center p-6 bg-[#F6F4EF] rounded-2xl border border-[#DDD7CB] space-y-4">
+                <div className="p-4 bg-white rounded-2xl shadow-luxury border-2 border-[#B8864B]/60 inline-block relative">
                   {upiOrder?.upiUri ? (
                     <QRCodeCanvas
                       id="mystery-upi-qr"
@@ -512,8 +512,8 @@ export const CheckoutPage = () => {
                   )}
                   {/* Watermark in center of QR */}
                   <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-                    <div className="w-9 h-9 bg-[#14251F] rounded-full flex items-center justify-center border-2 border-white shadow">
-                      <Sparkles className="w-4 h-4 text-[#C6A66B]" />
+                    <div className="w-9 h-9 bg-[#101418] rounded-full flex items-center justify-center border-2 border-white shadow">
+                      <Sparkles className="w-4 h-4 text-[#B8864B]" />
                     </div>
                   </div>
                 </div>
@@ -527,7 +527,7 @@ export const CheckoutPage = () => {
                   {['Google Pay', 'PhonePe', 'Paytm', 'BHIM', 'CRED UPI'].map((app) => (
                     <span
                       key={app}
-                      className="px-2.5 py-1 bg-white border border-[#E4DFD5] rounded-lg text-[10px] font-bold text-[#14251F] shadow-sm"
+                      className="px-2.5 py-1 bg-white border border-[#DDD7CB] rounded-lg text-[10px] font-bold text-[#101418] shadow-sm"
                     >
                       {app}
                     </span>
@@ -539,18 +539,18 @@ export const CheckoutPage = () => {
                   <button
                     type="button"
                     onClick={handleDownloadQr}
-                    className="px-3.5 py-2 bg-white hover:bg-[#F8F6F0] border border-[#E4DFD5] text-[#14251F] rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-all shadow-sm"
+                    className="px-3.5 py-2 bg-white hover:bg-[#F6F4EF] border border-[#DDD7CB] text-[#101418] rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-all shadow-sm"
                   >
-                    <Download className="w-3.5 h-3.5 text-[#C6A66B]" />
+                    <Download className="w-3.5 h-3.5 text-[#B8864B]" />
                     <span>Download QR Code</span>
                   </button>
 
                   {upiOrder?.upiUri && (
                     <a
                       href={upiOrder.upiUri}
-                      className="px-3.5 py-2 bg-[#14251F] hover:bg-[#1A2F27] text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-all shadow-sm"
+                      className="px-3.5 py-2 bg-[#101418] hover:bg-[#1A2F27] text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-all shadow-sm"
                     >
-                      <Smartphone className="w-3.5 h-3.5 text-[#C6A66B]" />
+                      <Smartphone className="w-3.5 h-3.5 text-[#B8864B]" />
                       <span>Open in UPI App</span>
                     </a>
                   )}
@@ -558,10 +558,10 @@ export const CheckoutPage = () => {
                   <button
                     type="button"
                     onClick={handleCopyVpa}
-                    className="px-3.5 py-2 bg-white hover:bg-[#F8F6F0] border border-[#E4DFD5] text-[#5A626A] hover:text-[#14251F] rounded-xl text-xs font-medium flex items-center gap-1.5 transition-all"
+                    className="px-3.5 py-2 bg-white hover:bg-[#F6F4EF] border border-[#DDD7CB] text-[#5A626A] hover:text-[#101418] rounded-xl text-xs font-medium flex items-center gap-1.5 transition-all"
                     title="Secondary fallback"
                   >
-                    {copiedVpa ? <Check className="w-3.5 h-3.5 text-[#0D8A5E]" /> : <Copy className="w-3.5 h-3.5" />}
+                    {copiedVpa ? <Check className="w-3.5 h-3.5 text-[#0E7C6B]" /> : <Copy className="w-3.5 h-3.5" />}
                     <span>{copiedVpa ? 'UPI ID Copied' : 'Copy VPA: 6302714896@mbk'}</span>
                   </button>
                 </div>
@@ -578,7 +578,7 @@ export const CheckoutPage = () => {
                     value={upiUtr}
                     onChange={(e) => setUpiUtr(e.target.value)}
                     placeholder="e.g. 412345678901 (from your UPI app receipt)"
-                    className="w-full p-3 bg-[#F8F6F0] rounded-xl border border-[#E4DFD5] text-xs font-mono text-[#14251F] focus:outline-none focus:border-[#C6A66B]"
+                    className="w-full p-3 bg-[#F6F4EF] rounded-xl border border-[#DDD7CB] text-xs font-mono text-[#101418] focus:outline-none focus:border-[#B8864B]"
                   />
                   <span className="text-[10px] text-[#5A626A] mt-1 block">
                     Our backend performs cryptographic and transaction audit verification before revealing the hotel.
@@ -589,7 +589,7 @@ export const CheckoutPage = () => {
                   type="button"
                   onClick={handleCompleteUpiPayment}
                   disabled={loading}
-                  className="w-full py-4 bg-[#C6A66B] hover:bg-[#B5955A] text-[#14251F] font-bold text-xs uppercase tracking-wider rounded-2xl transition-all shadow-luxury-gold flex items-center justify-center gap-2"
+                  className="w-full py-4 bg-[#B8864B] hover:bg-[#9E703B] text-[#101418] font-bold text-xs uppercase tracking-wider rounded-2xl transition-all shadow-luxury-gold flex items-center justify-center gap-2"
                 >
                   {loading ? (
                     <>
@@ -609,21 +609,21 @@ export const CheckoutPage = () => {
 
           {/* TAB 2: RAZORPAY SANDBOX CARD CHECKOUT */}
           {selectedMethod === 'RAZORPAY_CARD' && (
-            <div className="bg-white rounded-3xl border border-[#E4DFD5] p-6 sm:p-8 space-y-6 shadow-luxury-lg">
-              <div className="flex items-center justify-between pb-4 border-b border-[#EFECE4]">
+            <div className="bg-white rounded-3xl border border-[#DDD7CB] p-6 sm:p-8 space-y-6 shadow-luxury-lg">
+              <div className="flex items-center justify-between pb-4 border-b border-[#ECE8DF]">
                 <div className="flex items-center gap-2">
-                  <CreditCard className="w-5 h-5 text-[#C6A66B]" />
-                  <h3 className="font-editorial text-2xl text-[#14251F]">
+                  <CreditCard className="w-5 h-5 text-[#B8864B]" />
+                  <h3 className="font-editorial text-2xl text-[#101418]">
                     Razorpay Sandbox Checkout
                   </h3>
                 </div>
-                <span className="text-[10px] font-bold text-[#0D8A5E] bg-emerald-50 px-2 py-0.5 rounded-full">
+                <span className="text-[10px] font-bold text-[#0E7C6B] bg-emerald-50 px-2 py-0.5 rounded-full">
                   Test Mode
                 </span>
               </div>
 
-              <div className="bg-[#14251F] text-white p-5 rounded-2xl space-y-2">
-                <div className="text-[10px] text-[#C6A66B] font-bold uppercase tracking-wider">
+              <div className="bg-[#101418] text-white p-5 rounded-2xl space-y-2">
+                <div className="text-[10px] text-[#B8864B] font-bold uppercase tracking-wider">
                   Order Reference
                 </div>
                 <div className="text-sm font-mono font-bold">
@@ -636,12 +636,12 @@ export const CheckoutPage = () => {
               </div>
 
               <div className="space-y-3 text-xs">
-                <div className="p-3 bg-[#F8F6F0] rounded-xl border border-[#E4DFD5]">
-                  <span className="font-semibold block text-[#14251F]">Simulated Payment Method</span>
+                <div className="p-3 bg-[#F6F4EF] rounded-xl border border-[#DDD7CB]">
+                  <span className="font-semibold block text-[#101418]">Simulated Payment Method</span>
                   <span className="text-[#5A626A]">Test International Credit / Debit Card (Sandbox Auto-Approved)</span>
                 </div>
-                <div className="p-3 bg-[#F8F6F0] rounded-xl border border-[#E4DFD5] text-[11px] text-[#5A626A] flex items-center gap-2">
-                  <ShieldCheck className="w-4 h-4 text-[#0D8A5E] shrink-0" />
+                <div className="p-3 bg-[#F6F4EF] rounded-xl border border-[#DDD7CB] text-[11px] text-[#5A626A] flex items-center gap-2">
+                  <ShieldCheck className="w-4 h-4 text-[#0E7C6B] shrink-0" />
                   <span>Verified cryptographic HMAC-SHA256 signature verification in Spring Boot.</span>
                 </div>
               </div>
@@ -650,7 +650,7 @@ export const CheckoutPage = () => {
                 type="button"
                 onClick={handleCompleteRazorpayPayment}
                 disabled={loading}
-                className="w-full py-4 bg-[#C6A66B] hover:bg-[#B5955A] text-[#14251F] font-bold text-xs uppercase tracking-wider rounded-2xl transition-all shadow-luxury-gold flex items-center justify-center gap-2"
+                className="w-full py-4 bg-[#B8864B] hover:bg-[#9E703B] text-[#101418] font-bold text-xs uppercase tracking-wider rounded-2xl transition-all shadow-luxury-gold flex items-center justify-center gap-2"
               >
                 {loading ? 'Verifying HMAC Signature...' : `Pay $${subtotal.toFixed(2)} & Unmask Hotel`}
               </button>
@@ -661,18 +661,18 @@ export const CheckoutPage = () => {
 
       {/* STEP 4: SECRET HOTEL IDENTITY REVEALED VOUCHER */}
       {step === 4 && (
-        <div className="bg-white rounded-3xl border-2 border-[#C6A66B] p-8 sm:p-12 space-y-8 shadow-2xl relative overflow-hidden">
+        <div className="bg-white rounded-3xl border-2 border-[#B8864B] p-8 sm:p-12 space-y-8 shadow-2xl relative overflow-hidden">
           {/* Header Seal */}
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-[#E4DFD5]">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-[#DDD7CB]">
             <div className="flex items-center gap-3">
-              <div className="w-12 h-12 rounded-2xl bg-[#0D8A5E] text-white flex items-center justify-center font-bold">
+              <div className="w-12 h-12 rounded-2xl bg-[#0E7C6B] text-white flex items-center justify-center font-bold">
                 <CheckCircle2 className="w-7 h-7" />
               </div>
               <div>
-                <span className="text-xs font-bold uppercase tracking-widest text-[#0D8A5E] block">
+                <span className="text-xs font-bold uppercase tracking-widest text-[#0E7C6B] block">
                   Confidential Identity Unmasked
                 </span>
-                <h2 className="font-editorial text-3xl sm:text-4xl text-[#14251F]">
+                <h2 className="font-editorial text-3xl sm:text-4xl text-[#101418]">
                   Reservation Confirmed!
                 </h2>
               </div>
@@ -680,20 +680,20 @@ export const CheckoutPage = () => {
 
             <div className="text-right">
               <span className="text-[11px] text-[#5A626A] block">Booking Reference</span>
-              <span className="font-mono text-base font-bold text-[#14251F]">
+              <span className="font-mono text-base font-bold text-[#101418]">
                 {booking?.bookingReference || 'BK-CONFIRMED-2026'}
               </span>
             </div>
           </div>
 
           {/* Unmasked Hotel Dossier Card */}
-          <div className="bg-[#14251F] text-white p-6 sm:p-8 rounded-3xl border border-[#C6A66B]/50 shadow-luxury-lg space-y-4">
+          <div className="bg-[#101418] text-white p-6 sm:p-8 rounded-3xl border border-[#B8864B]/50 shadow-luxury-lg space-y-4">
             <div className="flex items-center justify-between">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#C6A66B] flex items-center gap-1.5">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#B8864B] flex items-center gap-1.5">
                 <Sparkles className="w-4 h-4" />
                 Your Official 5-Star Hotel Partner
               </span>
-              <span className="text-xs bg-[#0D8A5E] text-white font-bold px-3 py-0.5 rounded-full">
+              <span className="text-xs bg-[#0E7C6B] text-white font-bold px-3 py-0.5 rounded-full">
                 CONFIRMED
               </span>
             </div>
@@ -704,14 +704,14 @@ export const CheckoutPage = () => {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-white/10 text-xs">
               <div className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-[#C6A66B] shrink-0 mt-0.5" />
+                <MapPin className="w-4 h-4 text-[#B8864B] shrink-0 mt-0.5" />
                 <span>
                   <strong>Address:</strong><br />
                   {booking?.hotelAddress || '42 MG Road, Indiranagar, Bangalore - 560038'}
                 </span>
               </div>
               <div className="flex items-start gap-2.5">
-                <Phone className="w-4 h-4 text-[#C6A66B] shrink-0 mt-0.5" />
+                <Phone className="w-4 h-4 text-[#B8864B] shrink-0 mt-0.5" />
                 <span>
                   <strong>VIP Concierge Desk:</strong><br />
                   {booking?.hotelPhone || '+91 80 2345 6789'}
@@ -721,22 +721,22 @@ export const CheckoutPage = () => {
           </div>
 
           {/* Stay Specifics */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 p-4 bg-[#F8F6F0] rounded-2xl border border-[#E4DFD5] text-xs">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 p-4 bg-[#F6F4EF] rounded-2xl border border-[#DDD7CB] text-xs">
             <div>
               <span className="text-[#5A626A] block">Check-in</span>
-              <span className="font-bold text-[#14251F]">{checkIn}</span>
+              <span className="font-bold text-[#101418]">{checkIn}</span>
             </div>
             <div>
               <span className="text-[#5A626A] block">Check-out</span>
-              <span className="font-bold text-[#14251F]">{checkOut}</span>
+              <span className="font-bold text-[#101418]">{checkOut}</span>
             </div>
             <div>
               <span className="text-[#5A626A] block">Guest Name</span>
-              <span className="font-bold text-[#14251F]">{guestName}</span>
+              <span className="font-bold text-[#101418]">{guestName}</span>
             </div>
             <div>
               <span className="text-[#5A626A] block">Payment Method</span>
-              <span className="font-bold text-[#0D8A5E]">
+              <span className="font-bold text-[#0E7C6B]">
                 {selectedMethod === 'UPI_QR' ? 'UPI QR Payment (Verified)' : 'Card Payment (Verified)'}
               </span>
             </div>
@@ -746,14 +746,14 @@ export const CheckoutPage = () => {
           <div className="flex flex-wrap items-center justify-between gap-4 pt-4">
             <button
               onClick={() => window.print()}
-              className="px-4 py-2.5 rounded-xl border border-[#E4DFD5] hover:bg-[#F8F6F0] text-xs font-semibold text-[#14251F] inline-flex items-center gap-2"
+              className="px-4 py-2.5 rounded-xl border border-[#DDD7CB] hover:bg-[#F6F4EF] text-xs font-semibold text-[#101418] inline-flex items-center gap-2"
             >
               <Printer className="w-4 h-4" /> Print Reservation Voucher
             </button>
 
             <Link
-              to="/trips"
-              className="px-6 py-2.5 rounded-xl bg-[#14251F] hover:bg-[#1A2F27] text-white text-xs font-bold uppercase tracking-wider inline-flex items-center gap-2"
+              to="/v1/bookings/my"
+              className="px-6 py-2.5 rounded-xl bg-[#101418] hover:bg-[#1A2F27] text-white text-xs font-bold uppercase tracking-wider inline-flex items-center gap-2"
             >
               View in My Trips <ArrowRight className="w-4 h-4" />
             </Link>

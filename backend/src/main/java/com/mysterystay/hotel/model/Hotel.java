@@ -53,6 +53,9 @@ public class Hotel {
     @Column(length = 150)
     private String email;
 
+    @Column(name = "image_url", length = 500)
+    private String imageUrl;
+
     @Column(name = "is_verified", nullable = false)
     private boolean verified = false;
 
@@ -208,6 +211,14 @@ public class Hotel {
 
     public void setEmail(String email) {
         this.email = email;
+    }
+
+    public String getImageUrl() {
+        return imageUrl;
+    }
+
+    public void setImageUrl(String imageUrl) {
+        this.imageUrl = imageUrl;
     }
 
     public boolean isVerified() {

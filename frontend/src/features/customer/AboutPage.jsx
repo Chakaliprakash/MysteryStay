@@ -21,14 +21,14 @@ import {
 
 export const AboutPage = () => {
   return (
-    <div className="max-w-6xl mx-auto px-4 sm:px-8 py-12 space-y-16">
+    <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14 py-12 space-y-16">
       {/* 1. Header with Tagline */}
       <div className="text-center max-w-3xl mx-auto space-y-4">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#14251F] text-[#C6A66B] text-xs font-semibold border border-[#C6A66B]/30 shadow-sm">
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#101418] text-[#B8864B] text-xs font-semibold border border-[#B8864B]/30 shadow-sm">
           <Sparkles className="w-3.5 h-3.5" />
           <span>The Architect Behind MysteryStay</span>
         </div>
-        <h1 className="font-editorial text-4xl sm:text-6xl text-[#14251F] leading-tight">
+        <h1 className="font-editorial text-4xl sm:text-6xl text-[#101418] leading-tight">
           About the Developer
         </h1>
         <p className="text-lg sm:text-xl font-light text-[#8C6D32] italic">
@@ -37,11 +37,11 @@ export const AboutPage = () => {
       </div>
 
       {/* 2. Developer Profile Card */}
-      <div className="bg-white rounded-3xl border border-[#E4DFD5] shadow-luxury-lg p-8 sm:p-12 relative overflow-hidden">
+      <div className="bg-white rounded-3xl border border-[#DDD7CB] shadow-luxury-lg p-8 sm:p-12 relative overflow-hidden">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Photo Placeholder / Monogram Crest */}
           <div className="lg:col-span-4 flex flex-col items-center justify-center text-center">
-            <div className="relative w-44 h-44 sm:w-52 sm:h-52 rounded-3xl overflow-hidden bg-gradient-to-br from-[#14251F] to-[#0C1814] border-2 border-[#C6A66B] shadow-2xl flex flex-col items-center justify-center p-4 group">
+            <div className="relative w-44 h-44 sm:w-52 sm:h-52 rounded-3xl overflow-hidden bg-gradient-to-br from-[#101418] to-[#0B0E11] border-2 border-[#B8864B] shadow-2xl flex flex-col items-center justify-center p-4 group">
               {/* Image with fallback */}
               <img 
                 src="/prakash-chakali.jpg" 
@@ -50,13 +50,13 @@ export const AboutPage = () => {
                 className="absolute inset-0 w-full h-full object-cover"
               />
               
-              <div className="w-20 h-20 rounded-2xl bg-[#C6A66B]/20 border border-[#C6A66B]/40 flex items-center justify-center text-[#DFCA9E] font-editorial text-3xl font-bold mb-3 shadow-inner">
+              <div className="w-20 h-20 rounded-2xl bg-[#B8864B]/20 border border-[#B8864B]/40 flex items-center justify-center text-[#D9A76A] font-editorial text-3xl font-bold mb-3 shadow-inner">
                 PC
               </div>
               <span className="text-xs font-bold text-white tracking-wider uppercase">
                 Prakash Chakali
               </span>
-              <span className="text-[10px] text-[#C6A66B] font-medium tracking-wide">
+              <span className="text-[10px] text-[#B8864B] font-medium tracking-wide">
                 Founder & Developer
               </span>
             </div>
@@ -66,7 +66,7 @@ export const AboutPage = () => {
                 href="https://github.com"
                 target="_blank"
                 rel="noreferrer"
-                className="p-2.5 rounded-xl bg-[#F8F6F0] hover:bg-[#EFECE4] text-[#14251F] transition-colors border border-[#E4DFD5]"
+                className="p-2.5 rounded-xl bg-[#F6F4EF] hover:bg-[#ECE8DF] text-[#101418] transition-colors border border-[#DDD7CB]"
                 title="GitHub"
               >
                 <Github className="w-4 h-4" />
@@ -75,14 +75,14 @@ export const AboutPage = () => {
                 href="https://linkedin.com"
                 target="_blank"
                 rel="noreferrer"
-                className="p-2.5 rounded-xl bg-[#F8F6F0] hover:bg-[#EFECE4] text-[#14251F] transition-colors border border-[#E4DFD5]"
+                className="p-2.5 rounded-xl bg-[#F6F4EF] hover:bg-[#ECE8DF] text-[#101418] transition-colors border border-[#DDD7CB]"
                 title="LinkedIn"
               >
                 <Linkedin className="w-4 h-4" />
               </a>
               <a
                 href="mailto:prakash.chakali@mysterystay.com"
-                className="p-2.5 rounded-xl bg-[#F8F6F0] hover:bg-[#EFECE4] text-[#14251F] transition-colors border border-[#E4DFD5]"
+                className="p-2.5 rounded-xl bg-[#F6F4EF] hover:bg-[#ECE8DF] text-[#101418] transition-colors border border-[#DDD7CB]"
                 title="Email Prakash"
               >
                 <Mail className="w-4 h-4" />
@@ -94,14 +94,14 @@ export const AboutPage = () => {
           <div className="lg:col-span-8 space-y-6">
             <div className="space-y-1">
               <div className="flex flex-wrap items-center gap-2">
-                <span className="text-xs font-bold uppercase tracking-widest text-[#C6A66B]">
+                <span className="text-xs font-bold uppercase tracking-widest text-[#B8864B]">
                   Prakash Chakali — Founder & Developer
                 </span>
-                <span className="px-2.5 py-0.5 rounded-full bg-emerald-50 text-[#0D8A5E] border border-emerald-200 text-[10px] font-bold">
+                <span className="px-2.5 py-0.5 rounded-full bg-emerald-50 text-[#0E7C6B] border border-emerald-200 text-[10px] font-bold">
                   Java & Full-Stack Architect
                 </span>
               </div>
-              <h2 className="font-editorial text-3xl sm:text-4xl text-[#14251F]">
+              <h2 className="font-editorial text-3xl sm:text-4xl text-[#101418]">
                 Prakash Chakali
               </h2>
               <p className="text-xs text-[#5A626A] font-medium">
@@ -110,7 +110,7 @@ export const AboutPage = () => {
             </div>
 
             {/* Official Bio Statement */}
-            <div className="p-6 bg-[#F8F6F0] rounded-2xl border-l-4 border-[#C6A66B] space-y-3">
+            <div className="p-6 bg-[#F6F4EF] rounded-2xl border-l-4 border-[#B8864B] space-y-3">
               <p className="text-sm sm:text-base text-[#1C1F24] leading-relaxed font-normal">
                 "I am a passionate Java developer focused on building scalable, user-friendly applications using Java, Spring Boot, React, and MySQL. I enjoy solving real-world problems through technology, exploring data structures and algorithms, and designing modern software experiences."
               </p>
@@ -123,11 +123,11 @@ export const AboutPage = () => {
             </div>
 
             {/* Core Tech Stack Chips */}
-            <div className="space-y-2 pt-2 border-t border-[#EFECE4]">
+            <div className="space-y-2 pt-2 border-t border-[#ECE8DF]">
               <span className="text-[10px] font-bold uppercase tracking-wider text-[#5A626A] block">
                 Core Engineering Stack:
               </span>
-              <div className="flex flex-wrap gap-2 text-[11px] font-medium text-[#14251F]">
+              <div className="flex flex-wrap gap-2 text-[11px] font-medium text-[#101418]">
                 {[
                   'Java 21',
                   'Spring Boot 3.3.5',
@@ -145,7 +145,7 @@ export const AboutPage = () => {
                 ].map((tech) => (
                   <span
                     key={tech}
-                    className="px-2.5 py-1 rounded-lg bg-[#F8F6F0] border border-[#E4DFD5] text-[#14251F]"
+                    className="px-2.5 py-1 rounded-lg bg-[#F6F4EF] border border-[#DDD7CB] text-[#101418]"
                   >
                     {tech}
                   </span>
@@ -158,11 +158,11 @@ export const AboutPage = () => {
 
       {/* 3. Project Vision & Philosophy */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <div className="bg-white rounded-3xl p-8 border border-[#E4DFD5] shadow-luxury space-y-4">
-          <div className="w-10 h-10 rounded-xl bg-[#14251F] text-[#C6A66B] flex items-center justify-center font-bold">
+        <div className="bg-white rounded-3xl p-8 border border-[#DDD7CB] shadow-luxury space-y-4">
+          <div className="w-10 h-10 rounded-xl bg-[#101418] text-[#B8864B] flex items-center justify-center font-bold">
             <Lock className="w-5 h-5" />
           </div>
-          <h3 className="font-editorial text-2xl text-[#14251F]">
+          <h3 className="font-editorial text-2xl text-[#101418]">
             Zero Rate-Parity Conflict
           </h3>
           <p className="text-xs text-[#5A626A] leading-relaxed">
@@ -170,11 +170,11 @@ export const AboutPage = () => {
           </p>
         </div>
 
-        <div className="bg-white rounded-3xl p-8 border border-[#E4DFD5] shadow-luxury space-y-4">
-          <div className="w-10 h-10 rounded-xl bg-[#14251F] text-[#C6A66B] flex items-center justify-center font-bold">
+        <div className="bg-white rounded-3xl p-8 border border-[#DDD7CB] shadow-luxury space-y-4">
+          <div className="w-10 h-10 rounded-xl bg-[#101418] text-[#B8864B] flex items-center justify-center font-bold">
             <Cpu className="w-5 h-5" />
           </div>
-          <h3 className="font-editorial text-2xl text-[#14251F]">
+          <h3 className="font-editorial text-2xl text-[#101418]">
             Algorithms in Production
           </h3>
           <p className="text-xs text-[#5A626A] leading-relaxed">
@@ -182,11 +182,11 @@ export const AboutPage = () => {
           </p>
         </div>
 
-        <div className="bg-white rounded-3xl p-8 border border-[#E4DFD5] shadow-luxury space-y-4">
-          <div className="w-10 h-10 rounded-xl bg-[#14251F] text-[#C6A66B] flex items-center justify-center font-bold">
+        <div className="bg-white rounded-3xl p-8 border border-[#DDD7CB] shadow-luxury space-y-4">
+          <div className="w-10 h-10 rounded-xl bg-[#101418] text-[#B8864B] flex items-center justify-center font-bold">
             <ShieldCheck className="w-5 h-5" />
           </div>
-          <h3 className="font-editorial text-2xl text-[#14251F]">
+          <h3 className="font-editorial text-2xl text-[#101418]">
             Concurrency & Integrity
           </h3>
           <p className="text-xs text-[#5A626A] leading-relaxed">
@@ -196,9 +196,9 @@ export const AboutPage = () => {
       </div>
 
       {/* 4. Interviewer Quick Navigation CTA */}
-      <div className="bg-[#14251F] text-white rounded-3xl p-8 sm:p-12 border border-[#C6A66B]/40 shadow-2xl flex flex-col md:flex-row items-center justify-between gap-6">
+      <div className="bg-[#101418] text-white rounded-3xl p-8 sm:p-12 border border-[#B8864B]/40 shadow-2xl flex flex-col md:flex-row items-center justify-between gap-6">
         <div className="space-y-2">
-          <span className="text-xs font-bold uppercase tracking-widest text-[#C6A66B]">
+          <span className="text-xs font-bold uppercase tracking-widest text-[#B8864B]">
             Interviewer & Reviewer Sandbox
           </span>
           <h3 className="font-editorial text-2xl sm:text-3xl text-white">
@@ -211,13 +211,13 @@ export const AboutPage = () => {
 
         <div className="flex flex-wrap items-center gap-3">
           <Link
-            to="/dsa-lab"
-            className="px-5 py-3 rounded-xl bg-[#C6A66B] hover:bg-[#B5955A] text-[#14251F] text-xs font-bold uppercase tracking-wider transition-all shadow-luxury-gold inline-flex items-center gap-2"
+            to="/v1/search/algorithms"
+            className="px-5 py-3 rounded-xl bg-[#B8864B] hover:bg-[#9E703B] text-[#101418] text-xs font-bold uppercase tracking-wider transition-all shadow-luxury-gold inline-flex items-center gap-2"
           >
             <Cpu className="w-4 h-4" /> Open DSA Lab
           </Link>
           <Link
-            to="/search"
+            to="/v1/hotels"
             className="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold rounded-xl transition-all inline-flex items-center gap-2"
           >
             Explore Deals <ArrowRight className="w-4 h-4" />

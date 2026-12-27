@@ -11,7 +11,7 @@ export const Card = ({
   return (
     <div
       className={`bg-white rounded-2xl ${
-        bordered ? 'border border-[#E4DFD5]' : ''
+        bordered ? 'border border-[#DDD7CB]' : ''
       } ${
         hoverEffect ? 'luxury-card-hover' : 'shadow-luxury'
       } ${padding} ${className}`}

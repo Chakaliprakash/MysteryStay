@@ -46,7 +46,7 @@ public class SecurityConfig {
 
     @Bean
     public PasswordEncoder passwordEncoder() {
-        return new BCryptPasswordEncoder(12);
+        return new BCryptPasswordEncoder(10);
     }
 
     @Bean
@@ -74,6 +74,7 @@ public class SecurityConfig {
                                 "/api/v1/auth/logout",
                                 "/api/v1/health/**",
                                 "/api/v1/amenities/**",
+                                "/api/v1/ai/**",
                                 "/api/v1/payments/webhook",
                                 "/actuator/**",
                                 "/error"
