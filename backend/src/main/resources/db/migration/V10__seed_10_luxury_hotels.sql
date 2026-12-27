@@ -68,7 +68,7 @@ WHERE NOT EXISTS (
 );
 
 INSERT INTO mystery_deals (room_type_id, mystery_title, description_clues, discount_percent, mystery_price, valid_from, valid_to, is_active)
-SELECT rt.id, v.title, v.clues, v.disc, ROUND(v.base_price * (100 - v.disc) / 100.0, 2), CURDATE(), DATE_ADD(CURDATE(), INTERVAL 60 DAY), TRUE
+SELECT rt.id, v.title, v.clues, v.disc, ROUND(v.base_price * (100 - v.disc) / 100.0, 2), CURRENT_DATE, CAST(TIMESTAMPADD(DAY, 60, CURRENT_DATE) AS DATE), TRUE
 FROM (
   SELECT 'The Leela Palace Bengaluru' AS hname, 380.00 AS base_price, 40 AS disc, 'Royal Palace Heritage Suite in Indiranagar' AS title, 'Palatial architecture with hand-carved pillars, lush gardens, lagoon swimming pool, and 24-hour butler service.' AS clues
   UNION ALL SELECT 'W Goa Vagator Cliffside Resort', 520.00, 50, 'Secluded Beachfront Cliff Villa with Plunge Pool', 'Perched above North Goa coast with private infinity plunge pool, sun deck, and direct cliff-path beach access.'
@@ -90,7 +90,7 @@ WHERE NOT EXISTS (
 INSERT IGNORE INTO room_inventories (room_type_id, inventory_date, total_rooms, booked_rooms, available_rooms, price_override, version)
 SELECT
   md.room_type_id,
-  DATE_ADD(CURDATE(), INTERVAL n.d DAY),
+  CAST(TIMESTAMPADD(DAY, n.d, CURRENT_DATE) AS DATE),
   8,
   2,
   6,
